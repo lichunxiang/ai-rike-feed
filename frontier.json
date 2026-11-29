@@ -6,6 +6,27 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-1b26df7fcf",
+      "date": "2026-11-29",
+      "tag": "产品与组织",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "lead": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "paras": [
+        "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-11-29。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
+      "attach": [
+        "w19d5",
+        "w22d3",
+        "w23d3"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      }
+    },
+    {
       "id": "auto-22ec09c3be",
       "date": "2026-11-28",
       "tag": "前沿观察",
@@ -657,6 +678,27 @@
       }
     },
     {
+      "id": "auto-3ba717bd8b",
+      "date": "2026-11-24",
+      "tag": "前沿观察",
+      "title": "How Intentful uses dots to make more time for growth",
+      "lead": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "paras": [
+        "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-11-24。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/intentful-dots"
+      }
+    },
+    {
       "id": "auto-a1ac49db04",
       "date": "2026-11-24",
       "tag": "前沿观察",
@@ -717,48 +759,6 @@
       "source": {
         "label": "量子位",
         "url": "https://www.qbitai.com/2026/11/512411.html"
-      }
-    },
-    {
-      "id": "auto-89819dcb83",
-      "date": "2026-11-24",
-      "tag": "前沿观察",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "lead": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "paras": [
-        "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-11-24。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-      }
-    },
-    {
-      "id": "auto-0f933ea24e",
-      "date": "2026-11-24",
-      "tag": "前沿观察",
-      "title": "Searching for distant planets with Astra",
-      "lead": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "paras": [
-        "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-11-24。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
       }
     }
   ]
