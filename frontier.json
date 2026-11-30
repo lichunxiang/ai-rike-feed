@@ -1,10 +1,94 @@
 {
   "edition": "2026.11",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-7a3367b170",
+      "date": "2026-11-30",
+      "tag": "前沿观察",
+      "title": "马斯克围观“Claude攻破RSA”，反转了",
+      "lead": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
+      "paras": [
+        "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-30。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/11/513838.html"
+      }
+    },
+    {
+      "id": "auto-35327a1667",
+      "date": "2026-11-30",
+      "tag": "开放权重",
+      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+      "lead": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+      "paras": [
+        "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-30。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "开放权重不等于随便用；许可、激活参数、显存和吞吐，决定它是不是真的「用得起」。",
+      "attach": [
+        "w16d1",
+        "w13d5",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/11/513820.html"
+      }
+    },
+    {
+      "id": "auto-41be7816f6",
+      "date": "2026-11-29",
+      "tag": "产品与组织",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "lead": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "paras": [
+        "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-11-29。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
+      "attach": [
+        "w19d5",
+        "w22d3",
+        "w23d3"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+      }
+    },
+    {
+      "id": "auto-810c829ac2",
+      "date": "2026-11-29",
+      "tag": "前沿观察",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "lead": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "paras": [
+        "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-11-29。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+      }
+    },
     {
       "id": "auto-1b26df7fcf",
       "date": "2026-11-29",
@@ -675,90 +759,6 @@
       "source": {
         "label": "量子位",
         "url": "https://www.qbitai.com/2026/11/512478.html"
-      }
-    },
-    {
-      "id": "auto-3ba717bd8b",
-      "date": "2026-11-24",
-      "tag": "前沿观察",
-      "title": "How Intentful uses dots to make more time for growth",
-      "lead": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "paras": [
-        "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-11-24。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/intentful-dots"
-      }
-    },
-    {
-      "id": "auto-a1ac49db04",
-      "date": "2026-11-24",
-      "tag": "前沿观察",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "lead": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "paras": [
-        "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-        "这条由 Google DeepMind 的公开 RSS 自动抓取，日期为 2026-11-24。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
-      }
-    },
-    {
-      "id": "auto-145086468d",
-      "date": "2026-11-24",
-      "tag": "具身与机器人",
-      "title": "高德发布世界模型ABot-World 0.5，支持构建音画同步、可实时重塑的AI物理世界",
-      "lead": "近日，阿里巴巴集团旗下高德正式发布新一代通用交互式世界模型 ABot-World 0.5。",
-      "paras": [
-        "近日，阿里巴巴集团旗下高德正式发布新一代通用交互式世界模型 ABot-World 0.5。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-24。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
-      "attach": [
-        "w15d3",
-        "w15d5",
-        "w21d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/512454.html"
-      }
-    },
-    {
-      "id": "auto-c7b908cbd7",
-      "date": "2026-11-24",
-      "tag": "前沿观察",
-      "title": "最新议程与嘉宾阵容公布！2027中国AIoT产业年会，11月27日深圳见",
-      "lead": "2026年11月27日，2027中国AIoT产业年会暨创新私董会将在深圳柏悦酒店举行",
-      "paras": [
-        "2026年11月27日，2027中国AIoT产业年会暨创新私董会将在深圳柏悦酒店举行",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-24。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/512411.html"
       }
     }
   ]
