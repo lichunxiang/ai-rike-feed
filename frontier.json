@@ -1,10 +1,304 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-5a4b3ed216",
+      "date": "2026-12-01",
+      "tag": "专才与安全",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "lead": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "paras": [
+        "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026"
+      }
+    },
+    {
+      "id": "auto-e01cfe7f39",
+      "date": "2026-12-01",
+      "tag": "前沿观察",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "lead": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "paras": [
+        "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+        "这条由 Google DeepMind 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      }
+    },
+    {
+      "id": "auto-320e3de2ef",
+      "date": "2026-12-01",
+      "tag": "智能体",
+      "title": "Building the next cognitive network",
+      "lead": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathemati…",
+      "paras": [
+        "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+      }
+    },
+    {
+      "id": "auto-904cf2146b",
+      "date": "2026-12-01",
+      "tag": "智能体",
+      "title": "Securing the enterprise with AI detection and response",
+      "lead": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity…",
+      "paras": [
+        "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+      }
+    },
+    {
+      "id": "auto-8bdcd705ad",
+      "date": "2026-12-01",
+      "tag": "智能体",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "lead": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agenti…",
+      "paras": [
+        "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+      }
+    },
+    {
+      "id": "auto-01bbf4bd63",
+      "date": "2026-12-01",
+      "tag": "词元工厂",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "lead": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "paras": [
+        "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+      }
+    },
+    {
+      "id": "auto-bd50c69fd7",
+      "date": "2026-12-01",
+      "tag": "前沿观察",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "lead": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "paras": [
+        "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+      }
+    },
+    {
+      "id": "auto-db705f6b25",
+      "date": "2026-12-01",
+      "tag": "词元工厂",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "lead": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "paras": [
+        "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+      }
+    },
+    {
+      "id": "auto-a9f4e28d53",
+      "date": "2026-12-01",
+      "tag": "具身与机器人",
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "lead": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+      "paras": [
+        "车上做决定和车下改模型，可以沿着同一条记录往回查",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
+      "attach": [
+        "w15d3",
+        "w15d5",
+        "w21d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/514239.html"
+      }
+    },
+    {
+      "id": "auto-84da0b5c2e",
+      "date": "2026-12-01",
+      "tag": "开放权重",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "lead": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "paras": [
+        "梗图、论文、CAD工程图全能重绘，还能拆开改",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "开放权重不等于随便用；许可、激活参数、显存和吞吐，决定它是不是真的「用得起」。",
+      "attach": [
+        "w16d1",
+        "w13d5",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/514133.html"
+      }
+    },
+    {
+      "id": "auto-674012dd7c",
+      "date": "2026-12-01",
+      "tag": "开放权重",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "lead": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "paras": [
+        "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "开放权重不等于随便用；许可、激活参数、显存和吞吐，决定它是不是真的「用得起」。",
+      "attach": [
+        "w16d1",
+        "w13d5",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/514127.html"
+      }
+    },
+    {
+      "id": "auto-af3e1eba4b",
+      "date": "2026-12-01",
+      "tag": "智能体",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "lead": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, deve…",
+      "paras": [
+        "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, ex…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2611.35062"
+      }
+    },
+    {
+      "id": "auto-94c3393fb3",
+      "date": "2026-12-01",
+      "tag": "词元工厂",
+      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+      "lead": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with b…",
+      "paras": [
+        "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no longer compiled on current hardware, we revived it and extended it with a new family of finite-domain potential heuristics. The extension is deliberately non-invasive: the original atomic sidecar format and its default behavior are preserved, while a versioned sidecar carries conjunctions of state-bit literals and two integer weights per feature. Offline, a mixed-integer line…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2611.35069"
+      }
+    },
+    {
+      "id": "auto-daee7b6006",
+      "date": "2026-12-01",
+      "tag": "智能体",
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "lead": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for…",
+      "paras": [
+        "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its secur…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2611.35150"
+      }
+    },
     {
       "id": "auto-b30110a8f7",
       "date": "2026-11-30",
@@ -465,300 +759,6 @@
       "source": {
         "label": "量子位",
         "url": "https://www.qbitai.com/2026/11/513577.html"
-      }
-    },
-    {
-      "id": "auto-703d06f4d9",
-      "date": "2026-11-28",
-      "tag": "开放权重",
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "lead": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-      "paras": [
-        "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-28。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "开放权重不等于随便用；许可、激活参数、显存和吞吐，决定它是不是真的「用得起」。",
-      "attach": [
-        "w16d1",
-        "w13d5",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/513535.html"
-      }
-    },
-    {
-      "id": "auto-46cf6f29c8",
-      "date": "2026-11-28",
-      "tag": "前沿观察",
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "lead": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-      "paras": [
-        "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-28。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/513428.html"
-      }
-    },
-    {
-      "id": "auto-cd09a2c603",
-      "date": "2026-11-27",
-      "tag": "具身与机器人",
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-      "lead": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-      "paras": [
-        "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-27。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
-      "attach": [
-        "w15d3",
-        "w15d5",
-        "w21d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/513352.html"
-      }
-    },
-    {
-      "id": "auto-8870343ccb",
-      "date": "2026-11-27",
-      "tag": "词元工厂",
-      "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-      "lead": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
-      "paras": [
-        "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-27。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/513346.html"
-      }
-    },
-    {
-      "id": "auto-065c22e522",
-      "date": "2026-11-27",
-      "tag": "前沿观察",
-      "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
-      "lead": "11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0",
-      "paras": [
-        "11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-27。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/513211.html"
-      }
-    },
-    {
-      "id": "auto-29e48434ba",
-      "date": "2026-11-27",
-      "tag": "智能体",
-      "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-      "lead": "Quickwit查询总耗时降31%，最高降87%",
-      "paras": [
-        "Quickwit查询总耗时降31%，最高降87%",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-27。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/513163.html"
-      }
-    },
-    {
-      "id": "auto-385f42285d",
-      "date": "2026-11-27",
-      "tag": "前沿观察",
-      "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
-      "lead": "3D生成的竞争重点正在从“能看”转向“能用”",
-      "paras": [
-        "3D生成的竞争重点正在从“能看”转向“能用”",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-27。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/513155.html"
-      }
-    },
-    {
-      "id": "auto-11015b3e9e",
-      "date": "2026-11-27",
-      "tag": "词元工厂",
-      "title": "Context Scaling: A New Frontier of AI Scaling",
-      "lead": "arXiv:2611.33160v1 Announce Type: new Abstract: Many failures of deployed AI arise not from weak inference but from a mismatch between the state a task depends on and the context available…",
-      "paras": [
-        "arXiv:2611.33160v1 Announce Type: new Abstract: Many failures of deployed AI arise not from weak inference but from a mismatch between the state a task depends on and the context available when the system acts. Relevant user state, repository revisions, tool traces, sensor readings, or environment changes may be unavailable, distorted, or poorly selected. We call the effort to reduce this bottleneck context scaling. We frame a model as $P_\\theta(d\\mid c)$ within a system governed by three budgets: training $B_\\theta$, decision-time $B_d$, and context-infrastructure $B_c$. Pretraining scaling invests in $\\theta$; decision-time scaling searches, refines, or verifies decisions under supplied c…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-11-27。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2611.33160"
-      }
-    },
-    {
-      "id": "auto-9ef9234bb2",
-      "date": "2026-11-27",
-      "tag": "评测",
-      "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-      "lead": "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own confidence, a learned judge mod…",
-      "paras": [
-        "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own confidence, a learned judge model, or a domain check. Each has a known weakness: an answer can be fluent but insecure, mathematically plausible but physically infeasible, or rated highly by a judge while quietly breaking a task requirement. We propose a scoring framework that combines a small set of hard checks every answer must pass with a wider set of softer checks whose scores are blended into one number per candidate. This adaptive scoring framework consists of three components: a drafting model that produces the candidates, a conf…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-11-27。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
-      "attach": [
-        "w16d1",
-        "w16d5",
-        "w19d4"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2611.33161"
-      }
-    },
-    {
-      "id": "auto-207423dc41",
-      "date": "2026-11-27",
-      "tag": "评测",
-      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-      "lead": "arXiv:2611.33165v1 Announce Type: new Abstract: AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalizatio…",
-      "paras": [
-        "arXiv:2611.33165v1 Announce Type: new Abstract: AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that connect a result to a formal library. Existing evaluations often provide isolated theorem statements in settings where much of this supporting theory is already available in Mathlib. We introduce AutoformBench, a benchmark of 341 Lean 4 formalization tasks drawn from 24 advanced mathematical sources. Lean-experienced mathematicians formalized and audited each target statement, leaving the corresp…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-11-27。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
-      "attach": [
-        "w16d1",
-        "w16d5",
-        "w19d4"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2611.33165"
-      }
-    },
-    {
-      "id": "auto-bf84d6f90d",
-      "date": "2026-11-26",
-      "tag": "词元工厂",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "lead": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "paras": [
-        "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-11-26。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-      }
-    },
-    {
-      "id": "auto-4dd7b9c29a",
-      "date": "2026-11-26",
-      "tag": "多模态",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "lead": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "paras": [
-        "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-11-26。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
-      "attach": [
-        "w15d3",
-        "w15d4",
-        "w15d5"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
-      }
-    },
-    {
-      "id": "auto-aa68f1a085",
-      "date": "2026-11-26",
-      "tag": "前沿观察",
-      "title": "381个AI直播冲刺证明P=NP！把GitHub干崩了",
-      "lead": "已跑了超过一万次会话，在Lean4里验证通过了2400多条引理",
-      "paras": [
-        "已跑了超过一万次会话，在Lean4里验证通过了2400多条引理",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-26。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/513021.html"
-      }
-    },
-    {
-      "id": "auto-d3ba0fe53f",
-      "date": "2026-11-26",
-      "tag": "产品与组织",
-      "title": "报名最后2天｜AI浪潮之中，来认识创造未来的人",
-      "lead": "12月6日，WAIC将携手第六届“海聚英才”全球创新创业峰会，把这场关于“人”的讨论带回现场。",
-      "paras": [
-        "12月6日，WAIC将携手第六届“海聚英才”全球创新创业峰会，把这场关于“人”的讨论带回现场。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-26。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
-      "attach": [
-        "w19d5",
-        "w22d3",
-        "w23d3"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/512942.html"
       }
     }
   ]
