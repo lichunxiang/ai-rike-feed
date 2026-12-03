@@ -1,10 +1,178 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-1bbcf3e643",
+      "date": "2026-12-03",
+      "tag": "前沿观察",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "lead": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "paras": [
+        "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+      }
+    },
+    {
+      "id": "auto-d323696389",
+      "date": "2026-12-02",
+      "tag": "前沿观察",
+      "title": "The demand for frontier intelligence",
+      "lead": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "paras": [
+        "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+      }
+    },
+    {
+      "id": "auto-7cf8b91d7c",
+      "date": "2026-12-02",
+      "tag": "前沿观察",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "lead": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "paras": [
+        "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/leave-a-nest"
+      }
+    },
+    {
+      "id": "auto-6eaa8162bd",
+      "date": "2026-12-02",
+      "tag": "前沿观察",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "lead": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "paras": [
+        "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+      }
+    },
+    {
+      "id": "auto-fde53340c7",
+      "date": "2026-12-02",
+      "tag": "词元工厂",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "lead": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "paras": [
+        "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+      }
+    },
+    {
+      "id": "auto-14653fe701",
+      "date": "2026-12-02",
+      "tag": "智能体",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "lead": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "paras": [
+        "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+      }
+    },
+    {
+      "id": "auto-5e1428294c",
+      "date": "2026-12-02",
+      "tag": "多模态",
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "lead": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "paras": [
+        "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
+      "attach": [
+        "w15d3",
+        "w15d4",
+        "w15d5"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/514400.html"
+      }
+    },
+    {
+      "id": "auto-8976b156ee",
+      "date": "2026-12-02",
+      "tag": "前沿观察",
+      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+      "lead": "12月9日，锁定MEET2027智能未来大会",
+      "paras": [
+        "12月9日，锁定MEET2027智能未来大会",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/514391.html"
+      }
+    },
     {
       "id": "auto-5a4b3ed216",
       "date": "2026-12-01",
@@ -591,174 +759,6 @@
       "source": {
         "label": "量子位",
         "url": "https://www.qbitai.com/2026/11/513838.html"
-      }
-    },
-    {
-      "id": "auto-35327a1667",
-      "date": "2026-11-30",
-      "tag": "开放权重",
-      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
-      "lead": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
-      "paras": [
-        "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-30。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "开放权重不等于随便用；许可、激活参数、显存和吞吐，决定它是不是真的「用得起」。",
-      "attach": [
-        "w16d1",
-        "w13d5",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/513820.html"
-      }
-    },
-    {
-      "id": "auto-41be7816f6",
-      "date": "2026-11-29",
-      "tag": "产品与组织",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "lead": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "paras": [
-        "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-11-29。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
-      "attach": [
-        "w19d5",
-        "w22d3",
-        "w23d3"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
-      }
-    },
-    {
-      "id": "auto-810c829ac2",
-      "date": "2026-11-29",
-      "tag": "前沿观察",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "lead": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "paras": [
-        "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-11-29。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
-      }
-    },
-    {
-      "id": "auto-1b26df7fcf",
-      "date": "2026-11-29",
-      "tag": "产品与组织",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "lead": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "paras": [
-        "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-11-29。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
-      "attach": [
-        "w19d5",
-        "w22d3",
-        "w23d3"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
-      }
-    },
-    {
-      "id": "auto-22ec09c3be",
-      "date": "2026-11-28",
-      "tag": "前沿观察",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "lead": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "paras": [
-        "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-11-28。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-      }
-    },
-    {
-      "id": "auto-f99d8d94f8",
-      "date": "2026-11-28",
-      "tag": "前沿观察",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "lead": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "paras": [
-        "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-11-28。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-      }
-    },
-    {
-      "id": "auto-e1cf366312",
-      "date": "2026-11-28",
-      "tag": "专才与安全",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "lead": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "paras": [
-        "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-11-28。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
-      }
-    },
-    {
-      "id": "auto-e8ca0f980f",
-      "date": "2026-11-28",
-      "tag": "前沿观察",
-      "title": "200亿美元…史上最贵AI自媒体",
-      "lead": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-      "paras": [
-        "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-28。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/513577.html"
       }
     }
   ]
