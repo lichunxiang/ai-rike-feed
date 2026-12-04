@@ -1,10 +1,199 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-2f90a63170",
+      "date": "2026-12-04",
+      "tag": "词元工厂",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "lead": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed exe…",
+      "paras": [
+        "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+      }
+    },
+    {
+      "id": "auto-332e8a623b",
+      "date": "2026-12-04",
+      "tag": "产业落地",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "lead": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "paras": [
+        "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
+      "attach": [
+        "w21d1",
+        "w23d1",
+        "w19d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+      }
+    },
+    {
+      "id": "auto-fa19595d52",
+      "date": "2026-12-03",
+      "tag": "评测",
+      "title": "How we measure alignment",
+      "lead": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "paras": [
+        "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
+      "attach": [
+        "w16d1",
+        "w16d5",
+        "w19d4"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/how-we-measure-alignment"
+      }
+    },
+    {
+      "id": "auto-4ce05c24f7",
+      "date": "2026-12-03",
+      "tag": "专才与安全",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "lead": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "paras": [
+        "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/intuit"
+      }
+    },
+    {
+      "id": "auto-3314351284",
+      "date": "2026-12-03",
+      "tag": "产业落地",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "lead": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "paras": [
+        "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
+      "attach": [
+        "w21d1",
+        "w23d1",
+        "w19d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/pillsbury"
+      }
+    },
+    {
+      "id": "auto-c08cf0e388",
+      "date": "2026-12-03",
+      "tag": "前沿观察",
+      "title": "Rethinking governance for AI at scale",
+      "lead": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cr…",
+      "paras": [
+        "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+      }
+    },
+    {
+      "id": "auto-82f500babc",
+      "date": "2026-12-03",
+      "tag": "产业落地",
+      "title": "Building for two complementary modes of AI work",
+      "lead": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of comm…",
+      "paras": [
+        "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
+      "attach": [
+        "w21d1",
+        "w23d1",
+        "w19d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+      }
+    },
+    {
+      "id": "auto-ef20a9329b",
+      "date": "2026-12-03",
+      "tag": "专才与安全",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "lead": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "paras": [
+        "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+      }
+    },
+    {
+      "id": "auto-5d9ec58e78",
+      "date": "2026-12-03",
+      "tag": "前沿观察",
+      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+      "lead": "异构智能计算联合实验室在浙江杭州正式揭牌",
+      "paras": [
+        "异构智能计算联合实验室在浙江杭州正式揭牌",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/514527.html"
+      }
+    },
     {
       "id": "auto-1bbcf3e643",
       "date": "2026-12-03",
@@ -24,6 +213,48 @@
       "source": {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+      }
+    },
+    {
+      "id": "auto-9fa3d1919e",
+      "date": "2026-12-02",
+      "tag": "具身与机器人",
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "lead": "人类不在，AI先替老马小播（ber）一会儿～",
+      "paras": [
+        "人类不在，AI先替老马小播（ber）一会儿～",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
+      "attach": [
+        "w15d3",
+        "w15d5",
+        "w21d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/514522.html"
+      }
+    },
+    {
+      "id": "auto-e46479fd71",
+      "date": "2026-12-02",
+      "tag": "前沿观察",
+      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+      "lead": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+      "paras": [
+        "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/514476.html"
       }
     },
     {
@@ -528,237 +759,6 @@
       "source": {
         "label": "OpenAI",
         "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
-      }
-    },
-    {
-      "id": "auto-8fd0f98e2d",
-      "date": "2026-11-30",
-      "tag": "前沿观察",
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "lead": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament la…",
-      "paras": [
-        "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-11-30。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
-      }
-    },
-    {
-      "id": "auto-f97ff1bc2d",
-      "date": "2026-11-30",
-      "tag": "前沿观察",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "lead": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here…",
-      "paras": [
-        "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-11-30。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
-      }
-    },
-    {
-      "id": "auto-2c677eda3b",
-      "date": "2026-11-30",
-      "tag": "具身与机器人",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "lead": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. The…",
-      "paras": [
-        "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-11-30。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
-      "attach": [
-        "w15d3",
-        "w15d5",
-        "w21d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
-      }
-    },
-    {
-      "id": "auto-f32bfc2547",
-      "date": "2026-11-30",
-      "tag": "前沿观察",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "lead": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforceme…",
-      "paras": [
-        "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-11-30。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
-      }
-    },
-    {
-      "id": "auto-ca674ceae1",
-      "date": "2026-11-30",
-      "tag": "前沿观察",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "lead": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "paras": [
-        "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-11-30。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
-      }
-    },
-    {
-      "id": "auto-26fb408d57",
-      "date": "2026-11-30",
-      "tag": "前沿观察",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "lead": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials…",
-      "paras": [
-        "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-11-30。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
-      }
-    },
-    {
-      "id": "auto-c67f96e104",
-      "date": "2026-11-30",
-      "tag": "前沿观察",
-      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-      "lead": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a diff…",
-      "paras": [
-        "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research .",
-        "这条由 Microsoft Research 的公开 RSS 自动抓取，日期为 2026-11-30。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "Microsoft Research",
-        "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
-      }
-    },
-    {
-      "id": "auto-f91b434407",
-      "date": "2026-11-30",
-      "tag": "前沿观察",
-      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
-      "lead": "11月28日，WISE2026商业之王大会在北京亦庄收官。",
-      "paras": [
-        "11月28日，WISE2026商业之王大会在北京亦庄收官。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-30。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/513962.html"
-      }
-    },
-    {
-      "id": "auto-27adb87611",
-      "date": "2026-11-30",
-      "tag": "产业落地",
-      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-      "lead": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
-      "paras": [
-        "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-30。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
-      "attach": [
-        "w21d1",
-        "w23d1",
-        "w19d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/513915.html"
-      }
-    },
-    {
-      "id": "auto-432e1692e5",
-      "date": "2026-11-30",
-      "tag": "前沿观察",
-      "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
-      "lead": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
-      "paras": [
-        "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-30。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/513878.html"
-      }
-    },
-    {
-      "id": "auto-7a3367b170",
-      "date": "2026-11-30",
-      "tag": "前沿观察",
-      "title": "马斯克围观“Claude攻破RSA”，反转了",
-      "lead": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
-      "paras": [
-        "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-11-30。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/11/513838.html"
       }
     }
   ]
