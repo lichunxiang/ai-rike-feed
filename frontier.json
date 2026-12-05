@@ -6,6 +6,153 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-4242317cdb",
+      "date": "2026-12-05",
+      "tag": "前沿观察",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "lead": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "paras": [
+        "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      }
+    },
+    {
+      "id": "auto-4427e32586",
+      "date": "2026-12-05",
+      "tag": "专才与安全",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "lead": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "paras": [
+        "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      }
+    },
+    {
+      "id": "auto-8f17b37823",
+      "date": "2026-12-05",
+      "tag": "前沿观察",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "lead": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "paras": [
+        "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+      }
+    },
+    {
+      "id": "auto-9991238c63",
+      "date": "2026-12-05",
+      "tag": "词元工厂",
+      "title": "Jensen Huang does not recall",
+      "lead": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "paras": [
+        "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+      }
+    },
+    {
+      "id": "auto-e1231e935e",
+      "date": "2026-12-05",
+      "tag": "词元工厂",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "lead": "Anthropic公开历代Claude训练底牌",
+      "paras": [
+        "Anthropic公开历代Claude训练底牌",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/515539.html"
+      }
+    },
+    {
+      "id": "auto-5aa06d26da",
+      "date": "2026-12-05",
+      "tag": "开放权重",
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "lead": "MiniCPM5-15B-A2.5B，了解一下~",
+      "paras": [
+        "MiniCPM5-15B-A2.5B，了解一下~",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "开放权重不等于随便用；许可、激活参数、显存和吞吐，决定它是不是真的「用得起」。",
+      "attach": [
+        "w16d1",
+        "w13d5",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/515458.html"
+      }
+    },
+    {
+      "id": "auto-9c8cc3fdef",
+      "date": "2026-12-05",
+      "tag": "前沿观察",
+      "title": "最新研究：失眠怕不是缺维D了",
+      "lead": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+      "paras": [
+        "想睡个好觉，原来咱还得关心下维D补的够不够。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/515422.html"
+      }
+    },
+    {
       "id": "auto-d3ad836878",
       "date": "2026-12-05",
       "tag": "词元工厂",
@@ -612,153 +759,6 @@
       "source": {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
-      }
-    },
-    {
-      "id": "auto-14653fe701",
-      "date": "2026-12-02",
-      "tag": "智能体",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "lead": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "paras": [
-        "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-      }
-    },
-    {
-      "id": "auto-5e1428294c",
-      "date": "2026-12-02",
-      "tag": "多模态",
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "lead": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-      "paras": [
-        "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
-      "attach": [
-        "w15d3",
-        "w15d4",
-        "w15d5"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/514400.html"
-      }
-    },
-    {
-      "id": "auto-8976b156ee",
-      "date": "2026-12-02",
-      "tag": "前沿观察",
-      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-      "lead": "12月9日，锁定MEET2027智能未来大会",
-      "paras": [
-        "12月9日，锁定MEET2027智能未来大会",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/514391.html"
-      }
-    },
-    {
-      "id": "auto-5a4b3ed216",
-      "date": "2026-12-01",
-      "tag": "专才与安全",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "lead": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "paras": [
-        "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/openai-aws-reinvent-2026"
-      }
-    },
-    {
-      "id": "auto-e01cfe7f39",
-      "date": "2026-12-01",
-      "tag": "前沿观察",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "lead": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "paras": [
-        "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-        "这条由 Google DeepMind 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-      }
-    },
-    {
-      "id": "auto-320e3de2ef",
-      "date": "2026-12-01",
-      "tag": "智能体",
-      "title": "Building the next cognitive network",
-      "lead": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathemati…",
-      "paras": [
-        "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
-      }
-    },
-    {
-      "id": "auto-904cf2146b",
-      "date": "2026-12-01",
-      "tag": "智能体",
-      "title": "Securing the enterprise with AI detection and response",
-      "lead": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity…",
-      "paras": [
-        "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
       }
     }
   ]
