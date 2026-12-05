@@ -1,10 +1,94 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-d3ad836878",
+      "date": "2026-12-05",
+      "tag": "词元工厂",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "lead": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "paras": [
+        "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+      }
+    },
+    {
+      "id": "auto-8f7267cc79",
+      "date": "2026-12-05",
+      "tag": "前沿观察",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "lead": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "paras": [
+        "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+      }
+    },
+    {
+      "id": "auto-deb25719df",
+      "date": "2026-12-04",
+      "tag": "前沿观察",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "lead": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "paras": [
+        "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+      }
+    },
+    {
+      "id": "auto-803e5de10c",
+      "date": "2026-12-04",
+      "tag": "词元工厂",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "lead": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "paras": [
+        "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+      }
+    },
     {
       "id": "auto-cefa0ef5ca",
       "date": "2026-12-04",
@@ -675,90 +759,6 @@
       "source": {
         "label": "MIT Technology Review",
         "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
-      }
-    },
-    {
-      "id": "auto-8bdcd705ad",
-      "date": "2026-12-01",
-      "tag": "智能体",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "lead": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agenti…",
-      "paras": [
-        "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
-      }
-    },
-    {
-      "id": "auto-01bbf4bd63",
-      "date": "2026-12-01",
-      "tag": "词元工厂",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "lead": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "paras": [
-        "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
-      }
-    },
-    {
-      "id": "auto-bd50c69fd7",
-      "date": "2026-12-01",
-      "tag": "前沿观察",
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "lead": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "paras": [
-        "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
-      }
-    },
-    {
-      "id": "auto-db705f6b25",
-      "date": "2026-12-01",
-      "tag": "词元工厂",
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "lead": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "paras": [
-        "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-01。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
       }
     }
   ]
