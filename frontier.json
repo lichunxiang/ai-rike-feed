@@ -1,10 +1,52 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-65a7bc73dd",
+      "date": "2026-12-06",
+      "tag": "产业落地",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "lead": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "paras": [
+        "Anything is recommending that its app-building customers migrate to rival Replit.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-06。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
+      "attach": [
+        "w21d1",
+        "w23d1",
+        "w19d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+      }
+    },
+    {
+      "id": "auto-0c3692707f",
+      "date": "2026-12-06",
+      "tag": "前沿观察",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "lead": "This was probably inevitable.",
+      "paras": [
+        "This was probably inevitable.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-06。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+      }
+    },
     {
       "id": "auto-066684ea89",
       "date": "2026-12-06",
@@ -717,48 +759,6 @@
       "source": {
         "label": "量子位",
         "url": "https://www.qbitai.com/2026/12/514476.html"
-      }
-    },
-    {
-      "id": "auto-d323696389",
-      "date": "2026-12-02",
-      "tag": "前沿观察",
-      "title": "The demand for frontier intelligence",
-      "lead": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "paras": [
-        "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
-      }
-    },
-    {
-      "id": "auto-7cf8b91d7c",
-      "date": "2026-12-02",
-      "tag": "前沿观察",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "lead": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "paras": [
-        "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/leave-a-nest"
       }
     }
   ]
