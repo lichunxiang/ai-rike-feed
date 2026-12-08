@@ -6,6 +6,195 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-728a74ca6b",
+      "date": "2026-12-08",
+      "tag": "前沿观察",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "lead": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "paras": [
+        "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+      }
+    },
+    {
+      "id": "auto-99463e088e",
+      "date": "2026-12-08",
+      "tag": "产品与组织",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "lead": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "paras": [
+        "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
+      "attach": [
+        "w19d5",
+        "w22d3",
+        "w23d3"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/millennium-expands-openai-access"
+      }
+    },
+    {
+      "id": "auto-88b3b471e9",
+      "date": "2026-12-08",
+      "tag": "前沿观察",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "lead": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout fro…",
+      "paras": [
+        "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+      }
+    },
+    {
+      "id": "auto-67661b12a7",
+      "date": "2026-12-08",
+      "tag": "多模态",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "lead": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "paras": [
+        "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
+      "attach": [
+        "w15d3",
+        "w15d4",
+        "w15d5"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+      }
+    },
+    {
+      "id": "auto-8e6b3f18ad",
+      "date": "2026-12-08",
+      "tag": "智能体",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "lead": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "paras": [
+        "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+      }
+    },
+    {
+      "id": "auto-814952c4ef",
+      "date": "2026-12-08",
+      "tag": "词元工厂",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "lead": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "paras": [
+        "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+      }
+    },
+    {
+      "id": "auto-9ab50901e9",
+      "date": "2026-12-08",
+      "tag": "词元工厂",
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "lead": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "paras": [
+        "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/515936.html"
+      }
+    },
+    {
+      "id": "auto-eb22bcb58f",
+      "date": "2026-12-08",
+      "tag": "多模态",
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "lead": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "paras": [
+        "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
+      "attach": [
+        "w15d3",
+        "w15d4",
+        "w15d5"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/515914.html"
+      }
+    },
+    {
+      "id": "auto-ef29ba3f33",
+      "date": "2026-12-08",
+      "tag": "前沿观察",
+      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+      "lead": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+      "paras": [
+        "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/515904.html"
+      }
+    },
+    {
       "id": "auto-306e33e6bc",
       "date": "2026-12-07",
       "tag": "产业落地",
@@ -570,195 +759,6 @@
       "source": {
         "label": "OpenAI",
         "url": "https://openai.com/index/expanding-ai-access-california-government"
-      }
-    },
-    {
-      "id": "auto-127afc0e92",
-      "date": "2026-12-04",
-      "tag": "词元工厂",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "lead": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "paras": [
-        "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
-      }
-    },
-    {
-      "id": "auto-e8eec2accb",
-      "date": "2026-12-04",
-      "tag": "智能体",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "lead": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "paras": [
-        "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
-      }
-    },
-    {
-      "id": "auto-869d768968",
-      "date": "2026-12-04",
-      "tag": "前沿观察",
-      "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
-      "lead": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
-      "paras": [
-        "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/514970.html"
-      }
-    },
-    {
-      "id": "auto-a853672973",
-      "date": "2026-12-04",
-      "tag": "产业落地",
-      "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
-      "lead": "2026企业家博鳌论坛系列活动在海南博鳌举行",
-      "paras": [
-        "2026企业家博鳌论坛系列活动在海南博鳌举行",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
-      "attach": [
-        "w21d1",
-        "w23d1",
-        "w19d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/514935.html"
-      }
-    },
-    {
-      "id": "auto-5e4c3cf933",
-      "date": "2026-12-04",
-      "tag": "开放权重",
-      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
-      "lead": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
-      "paras": [
-        "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "开放权重不等于随便用；许可、激活参数、显存和吞吐，决定它是不是真的「用得起」。",
-      "attach": [
-        "w16d1",
-        "w13d5",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/514932.html"
-      }
-    },
-    {
-      "id": "auto-5c41fbd29a",
-      "date": "2026-12-04",
-      "tag": "智能体",
-      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
-      "lead": "arXiv:2612.04372v1 Announce Type: new Abstract: Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compr…",
-      "paras": [
-        "arXiv:2612.04372v1 Announce Type: new Abstract: Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compress knowledge effectively enough to be reused in later work. Shared libraries of formal mathematics now allow us to measure the compression and reuse of mathematical results, since every theorem is built from a common set of primitives through named definitions and lemmas, and dependency among the theorems is recorded precisely through their calls to one another. Here we define three dimensions of knowledge compression (conceptual, technical, and deductive) for the problem statements and proofs of Mathlib…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.04372"
-      }
-    },
-    {
-      "id": "auto-b51d705178",
-      "date": "2026-12-04",
-      "tag": "智能体",
-      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
-      "lead": "arXiv:2612.04420v1 Announce Type: new Abstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down w…",
-      "paras": [
-        "arXiv:2612.04420v1 Announce Type: new Abstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agents serve multiple stakeholders, interact with one another, and influence the preferences they are supposed to learn. We propose instead viewing alignment for general-purpose AI as an ongoing, resource-bounded, multi-stakeholder process of interaction, adaptation, and revision among humans and AI agents. We argue that no alignment process can satisfy all desirable properties simultaneously under the assumptions of the models considered. Impossibility results from social choice and repeated-train…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.04420"
-      }
-    },
-    {
-      "id": "auto-50920fbc1f",
-      "date": "2026-12-04",
-      "tag": "智能体",
-      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
-      "lead": "arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML…",
-      "paras": [
-        "arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production. Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides. In this paper, we present SkillTide, which manages this platform agent by evolving its skills from production feedback. To address fragmented and unlabeled feedback, we use evidence-based case constructio…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.04441"
-      }
-    },
-    {
-      "id": "auto-2f90a63170",
-      "date": "2026-12-04",
-      "tag": "词元工厂",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "lead": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed exe…",
-      "paras": [
-        "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
       }
     }
   ]
