@@ -1,10 +1,241 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-306e33e6bc",
+      "date": "2026-12-07",
+      "tag": "产业落地",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "lead": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank i…",
+      "paras": [
+        "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
+      "attach": [
+        "w21d1",
+        "w23d1",
+        "w19d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+      }
+    },
+    {
+      "id": "auto-a14f1c6255",
+      "date": "2026-12-07",
+      "tag": "前沿观察",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "lead": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will e…",
+      "paras": [
+        "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+      }
+    },
+    {
+      "id": "auto-41b40d5833",
+      "date": "2026-12-07",
+      "tag": "智能体",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "lead": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "paras": [
+        "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+      }
+    },
+    {
+      "id": "auto-e5f69093c6",
+      "date": "2026-12-07",
+      "tag": "词元工厂",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "lead": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "paras": [
+        "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+      }
+    },
+    {
+      "id": "auto-90f61459b8",
+      "date": "2026-12-07",
+      "tag": "前沿观察",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "lead": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "paras": [
+        "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+      }
+    },
+    {
+      "id": "auto-04f35e14c3",
+      "date": "2026-12-07",
+      "tag": "开放权重",
+      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+      "lead": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+      "paras": [
+        "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "开放权重不等于随便用；许可、激活参数、显存和吞吐，决定它是不是真的「用得起」。",
+      "attach": [
+        "w16d1",
+        "w13d5",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/515845.html"
+      }
+    },
+    {
+      "id": "auto-1b8254eb17",
+      "date": "2026-12-07",
+      "tag": "词元工厂",
+      "title": "评测，正在成为端侧AI的“最后一公里”",
+      "lead": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+      "paras": [
+        "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/515814.html"
+      }
+    },
+    {
+      "id": "auto-fb472107bd",
+      "date": "2026-12-07",
+      "tag": "词元工厂",
+      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+      "lead": "算力基础设施发展迎来基于RSI的第三次跃迁",
+      "paras": [
+        "算力基础设施发展迎来基于RSI的第三次跃迁",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/515803.html"
+      }
+    },
+    {
+      "id": "auto-a900bd6bb9",
+      "date": "2026-12-07",
+      "tag": "智能体",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "lead": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate thes…",
+      "paras": [
+        "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 27,720 items, we find that assistants honor explicitly declared revisions with near-perfect accuracy…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.06323"
+      }
+    },
+    {
+      "id": "auto-5bf6423be6",
+      "date": "2026-12-07",
+      "tag": "智能体",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "lead": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter i…",
+      "paras": [
+        "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step tasks are reliable once a previously unrecognized structured-output defect is fixed (a reasoning field must precede the numeric answer), but integration across steps fails through several distinct mechanisms, and one representation can make a step numerically ill-conditioned. Delegated to code, the picture changes. Across the seven models, writing…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.06327"
+      }
+    },
+    {
+      "id": "auto-e785b37231",
+      "date": "2026-12-07",
+      "tag": "智能体",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "lead": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate wo…",
+      "paras": [
+        "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterative agent self-improvement. SWO provides the meta-optimizer with three forms of structured context: (1) structured failure evidence, (2) an explicit editable-surface representation over prompts, tool…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.06334"
+      }
+    },
     {
       "id": "auto-65a7bc73dd",
       "date": "2026-12-06",
@@ -528,237 +759,6 @@
       "source": {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-      }
-    },
-    {
-      "id": "auto-332e8a623b",
-      "date": "2026-12-04",
-      "tag": "产业落地",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "lead": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "paras": [
-        "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
-      "attach": [
-        "w21d1",
-        "w23d1",
-        "w19d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-      }
-    },
-    {
-      "id": "auto-fa19595d52",
-      "date": "2026-12-03",
-      "tag": "评测",
-      "title": "How we measure alignment",
-      "lead": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "paras": [
-        "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
-      "attach": [
-        "w16d1",
-        "w16d5",
-        "w19d4"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/how-we-measure-alignment"
-      }
-    },
-    {
-      "id": "auto-4ce05c24f7",
-      "date": "2026-12-03",
-      "tag": "专才与安全",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "lead": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "paras": [
-        "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/intuit"
-      }
-    },
-    {
-      "id": "auto-3314351284",
-      "date": "2026-12-03",
-      "tag": "产业落地",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "lead": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "paras": [
-        "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
-      "attach": [
-        "w21d1",
-        "w23d1",
-        "w19d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/pillsbury"
-      }
-    },
-    {
-      "id": "auto-c08cf0e388",
-      "date": "2026-12-03",
-      "tag": "前沿观察",
-      "title": "Rethinking governance for AI at scale",
-      "lead": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cr…",
-      "paras": [
-        "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
-      }
-    },
-    {
-      "id": "auto-82f500babc",
-      "date": "2026-12-03",
-      "tag": "产业落地",
-      "title": "Building for two complementary modes of AI work",
-      "lead": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of comm…",
-      "paras": [
-        "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
-      "attach": [
-        "w21d1",
-        "w23d1",
-        "w19d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
-      }
-    },
-    {
-      "id": "auto-ef20a9329b",
-      "date": "2026-12-03",
-      "tag": "专才与安全",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "lead": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "paras": [
-        "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
-      }
-    },
-    {
-      "id": "auto-5d9ec58e78",
-      "date": "2026-12-03",
-      "tag": "前沿观察",
-      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-      "lead": "异构智能计算联合实验室在浙江杭州正式揭牌",
-      "paras": [
-        "异构智能计算联合实验室在浙江杭州正式揭牌",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/514527.html"
-      }
-    },
-    {
-      "id": "auto-1bbcf3e643",
-      "date": "2026-12-03",
-      "tag": "前沿观察",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "lead": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "paras": [
-        "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-03。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
-      }
-    },
-    {
-      "id": "auto-9fa3d1919e",
-      "date": "2026-12-02",
-      "tag": "具身与机器人",
-      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-      "lead": "人类不在，AI先替老马小播（ber）一会儿～",
-      "paras": [
-        "人类不在，AI先替老马小播（ber）一会儿～",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
-      "attach": [
-        "w15d3",
-        "w15d5",
-        "w21d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/514522.html"
-      }
-    },
-    {
-      "id": "auto-e46479fd71",
-      "date": "2026-12-02",
-      "tag": "前沿观察",
-      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
-      "lead": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
-      "paras": [
-        "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-02。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/514476.html"
       }
     }
   ]
