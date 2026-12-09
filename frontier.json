@@ -1,10 +1,220 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-04900533b9",
+      "date": "2026-12-09",
+      "tag": "开放权重",
+      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+      "lead": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+      "paras": [
+        "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "开放权重不等于随便用；许可、激活参数、显存和吞吐，决定它是不是真的「用得起」。",
+      "attach": [
+        "w16d1",
+        "w13d5",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/516163.html"
+      }
+    },
+    {
+      "id": "auto-79e90f7e76",
+      "date": "2026-12-09",
+      "tag": "评测",
+      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+      "lead": "代码能力专项TOP10 国模仅剩MiniMax M4",
+      "paras": [
+        "代码能力专项TOP10 国模仅剩MiniMax M4",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
+      "attach": [
+        "w16d1",
+        "w16d5",
+        "w19d4"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/516144.html"
+      }
+    },
+    {
+      "id": "auto-77363011d6",
+      "date": "2026-12-09",
+      "tag": "多模态",
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "lead": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+      "paras": [
+        "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
+      "attach": [
+        "w15d3",
+        "w15d4",
+        "w15d5"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/516116.html"
+      }
+    },
+    {
+      "id": "auto-e2897f085e",
+      "date": "2026-12-09",
+      "tag": "评测",
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "lead": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empath…",
+      "paras": [
+        "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with the structural tension between optimizing empathy and maintaining factual accuracy, often leading to ungrounded medical advice, sycophantic compliance, or cold, preachy refusals. To address these challenges, this paper presents a safety-gated, dual-pillar quantitative evaluation framework. Our approach decouples evaluation into clinical integrity (SI…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
+      "attach": [
+        "w16d1",
+        "w16d5",
+        "w19d4"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.11759"
+      }
+    },
+    {
+      "id": "auto-464c94a34b",
+      "date": "2026-12-09",
+      "tag": "智能体",
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "lead": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route se…",
+      "paras": [
+        "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. That treatment was not established: no trajectory contains a post-route measurement, the agent-callable STA tool returns pre-route metrics only, and final post-route results come from an evaluation flow the agent never sees. We therefore make no causal claim about feedback visibility; \"visible\" and \"…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.11765"
+      }
+    },
+    {
+      "id": "auto-534999569d",
+      "date": "2026-12-09",
+      "tag": "智能体",
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "lead": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UA…",
+      "paras": [
+        "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational risk. We propose a graph-grounded, physics-aware multimodal agentic framework that combines three evidence streams: structured visual claims from a fine-tuned YOLO model and a vision-language model adapted through Many-Shot In-Context Learning; an expert-curated knowledge graph of components, defects, severities, failure modes, engineering standards, risks, and maintenance actions; and physics-info…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.11766"
+      }
+    },
+    {
+      "id": "auto-2f71dd2835",
+      "date": "2026-12-08",
+      "tag": "专才与安全",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "lead": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "paras": [
+        "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/vulnerability-response-with-ai"
+      }
+    },
+    {
+      "id": "auto-a12b28ec75",
+      "date": "2026-12-08",
+      "tag": "前沿观察",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "lead": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "paras": [
+        "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+      }
+    },
+    {
+      "id": "auto-36cc121328",
+      "date": "2026-12-08",
+      "tag": "智能体",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "lead": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate…",
+      "paras": [
+        "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+      }
+    },
+    {
+      "id": "auto-32d00ef162",
+      "date": "2026-12-08",
+      "tag": "智能体",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "lead": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And…",
+      "paras": [
+        "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+      }
+    },
     {
       "id": "auto-728a74ca6b",
       "date": "2026-12-08",
@@ -549,216 +759,6 @@
       "source": {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-      }
-    },
-    {
-      "id": "auto-8f17b37823",
-      "date": "2026-12-05",
-      "tag": "前沿观察",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "lead": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "paras": [
-        "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-      }
-    },
-    {
-      "id": "auto-9991238c63",
-      "date": "2026-12-05",
-      "tag": "词元工厂",
-      "title": "Jensen Huang does not recall",
-      "lead": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "paras": [
-        "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
-      }
-    },
-    {
-      "id": "auto-e1231e935e",
-      "date": "2026-12-05",
-      "tag": "词元工厂",
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "lead": "Anthropic公开历代Claude训练底牌",
-      "paras": [
-        "Anthropic公开历代Claude训练底牌",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/515539.html"
-      }
-    },
-    {
-      "id": "auto-5aa06d26da",
-      "date": "2026-12-05",
-      "tag": "开放权重",
-      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-      "lead": "MiniCPM5-15B-A2.5B，了解一下~",
-      "paras": [
-        "MiniCPM5-15B-A2.5B，了解一下~",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "开放权重不等于随便用；许可、激活参数、显存和吞吐，决定它是不是真的「用得起」。",
-      "attach": [
-        "w16d1",
-        "w13d5",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/515458.html"
-      }
-    },
-    {
-      "id": "auto-9c8cc3fdef",
-      "date": "2026-12-05",
-      "tag": "前沿观察",
-      "title": "最新研究：失眠怕不是缺维D了",
-      "lead": "想睡个好觉，原来咱还得关心下维D补的够不够。",
-      "paras": [
-        "想睡个好觉，原来咱还得关心下维D补的够不够。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/515422.html"
-      }
-    },
-    {
-      "id": "auto-d3ad836878",
-      "date": "2026-12-05",
-      "tag": "词元工厂",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "lead": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "paras": [
-        "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-      }
-    },
-    {
-      "id": "auto-8f7267cc79",
-      "date": "2026-12-05",
-      "tag": "前沿观察",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "lead": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "paras": [
-        "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-05。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-      }
-    },
-    {
-      "id": "auto-deb25719df",
-      "date": "2026-12-04",
-      "tag": "前沿观察",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "lead": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "paras": [
-        "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-      }
-    },
-    {
-      "id": "auto-803e5de10c",
-      "date": "2026-12-04",
-      "tag": "词元工厂",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "lead": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "paras": [
-        "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-      }
-    },
-    {
-      "id": "auto-cefa0ef5ca",
-      "date": "2026-12-04",
-      "tag": "产业落地",
-      "title": "Expanding AI access for California’s public servants",
-      "lead": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "paras": [
-        "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-04。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
-      "attach": [
-        "w21d1",
-        "w23d1",
-        "w19d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/expanding-ai-access-california-government"
       }
     }
   ]
