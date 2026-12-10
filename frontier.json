@@ -6,6 +6,279 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-2c2198104b",
+      "date": "2026-12-10",
+      "tag": "前沿观察",
+      "title": "Investing in San Francisco",
+      "lead": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "paras": [
+        "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/investing-in-san-francisco-housing"
+      }
+    },
+    {
+      "id": "auto-7786d2bdaf",
+      "date": "2026-12-10",
+      "tag": "前沿观察",
+      "title": "Honoring human rights defenders",
+      "lead": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "paras": [
+        "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/honoring-human-rights-defenders"
+      }
+    },
+    {
+      "id": "auto-dafe551779",
+      "date": "2026-12-10",
+      "tag": "专才与安全",
+      "title": "Additional privacy information for Australian users",
+      "lead": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "paras": [
+        "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/policies/au-privacy-information"
+      }
+    },
+    {
+      "id": "auto-9d16164b7c",
+      "date": "2026-12-10",
+      "tag": "前沿观察",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "lead": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "paras": [
+        "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+        "这条由 Google DeepMind 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      }
+    },
+    {
+      "id": "auto-080b87281c",
+      "date": "2026-12-10",
+      "tag": "词元工厂",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "lead": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "paras": [
+        "The embattled Nvidia CEO testified in Congress for the third time this month.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+      }
+    },
+    {
+      "id": "auto-2bbabcecbf",
+      "date": "2026-12-10",
+      "tag": "前沿观察",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "lead": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "paras": [
+        "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+      }
+    },
+    {
+      "id": "auto-38b8ae643f",
+      "date": "2026-12-10",
+      "tag": "前沿观察",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "lead": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "paras": [
+        "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+      }
+    },
+    {
+      "id": "auto-4e2ec4004c",
+      "date": "2026-12-10",
+      "tag": "前沿观察",
+      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+      "lead": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+      "paras": [
+        "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/516330.html"
+      }
+    },
+    {
+      "id": "auto-d76c5a82d7",
+      "date": "2026-12-10",
+      "tag": "多模态",
+      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+      "lead": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+      "paras": [
+        "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
+      "attach": [
+        "w15d3",
+        "w15d4",
+        "w15d5"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/516326.html"
+      }
+    },
+    {
+      "id": "auto-9a47062531",
+      "date": "2026-12-10",
+      "tag": "智能体",
+      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+      "lead": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+      "paras": [
+        "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/516318.html"
+      }
+    },
+    {
+      "id": "auto-b6ab30ab8a",
+      "date": "2026-12-10",
+      "tag": "词元工厂",
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "lead": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of…",
+      "paras": [
+        "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were evaluated using SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, global SDR, spectral distances, and CLAP-based Fr\\'echet Audio Distance (FAD). Statistical comparisons employed paired Wilcoxon signed-rank tests with Holm correction a…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.13797"
+      }
+    },
+    {
+      "id": "auto-65397e2fed",
+      "date": "2026-12-10",
+      "tag": "具身与机器人",
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "lead": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep…",
+      "paras": [
+        "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short assessment of a reader can save when the system's model of that reader is wrong. We pose comprehension as a decision problem under uncertainty about what a reader knows, with the outcome fixed first: the active time needed to reach a stated quality, unaided, at a delay, on changed problems. Thirteen elementary propositions give conditional bounds. On eight published proof graph…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
+      "attach": [
+        "w15d3",
+        "w15d5",
+        "w21d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.13798"
+      }
+    },
+    {
+      "id": "auto-b7d5e50113",
+      "date": "2026-12-10",
+      "tag": "评测",
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "lead": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical…",
+      "paras": [
+        "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These criteria help enterprises shortlist techniques worth evaluating. To our surprise, a GRM method based on GaussianCopula itself remains competitive on quality and runtime across many datasets.",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
+      "attach": [
+        "w16d1",
+        "w16d5",
+        "w19d4"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.13814"
+      }
+    },
+    {
       "id": "auto-9569cb6e15",
       "date": "2026-12-10",
       "tag": "前沿观察",
@@ -486,279 +759,6 @@
       "source": {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
-      }
-    },
-    {
-      "id": "auto-8e6b3f18ad",
-      "date": "2026-12-08",
-      "tag": "智能体",
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "lead": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-      "paras": [
-        "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
-      }
-    },
-    {
-      "id": "auto-814952c4ef",
-      "date": "2026-12-08",
-      "tag": "词元工厂",
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "lead": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-      "paras": [
-        "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
-      }
-    },
-    {
-      "id": "auto-9ab50901e9",
-      "date": "2026-12-08",
-      "tag": "词元工厂",
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "lead": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
-      "paras": [
-        "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/515936.html"
-      }
-    },
-    {
-      "id": "auto-eb22bcb58f",
-      "date": "2026-12-08",
-      "tag": "多模态",
-      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-      "lead": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
-      "paras": [
-        "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
-      "attach": [
-        "w15d3",
-        "w15d4",
-        "w15d5"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/515914.html"
-      }
-    },
-    {
-      "id": "auto-ef29ba3f33",
-      "date": "2026-12-08",
-      "tag": "前沿观察",
-      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-      "lead": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
-      "paras": [
-        "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/515904.html"
-      }
-    },
-    {
-      "id": "auto-306e33e6bc",
-      "date": "2026-12-07",
-      "tag": "产业落地",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "lead": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank i…",
-      "paras": [
-        "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
-      "attach": [
-        "w21d1",
-        "w23d1",
-        "w19d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
-      }
-    },
-    {
-      "id": "auto-a14f1c6255",
-      "date": "2026-12-07",
-      "tag": "前沿观察",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "lead": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will e…",
-      "paras": [
-        "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
-      }
-    },
-    {
-      "id": "auto-41b40d5833",
-      "date": "2026-12-07",
-      "tag": "智能体",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "lead": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "paras": [
-        "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
-      }
-    },
-    {
-      "id": "auto-e5f69093c6",
-      "date": "2026-12-07",
-      "tag": "词元工厂",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "lead": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "paras": [
-        "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
-      }
-    },
-    {
-      "id": "auto-90f61459b8",
-      "date": "2026-12-07",
-      "tag": "前沿观察",
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "lead": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "paras": [
-        "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
-      }
-    },
-    {
-      "id": "auto-04f35e14c3",
-      "date": "2026-12-07",
-      "tag": "开放权重",
-      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-      "lead": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
-      "paras": [
-        "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "开放权重不等于随便用；许可、激活参数、显存和吞吐，决定它是不是真的「用得起」。",
-      "attach": [
-        "w16d1",
-        "w13d5",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/515845.html"
-      }
-    },
-    {
-      "id": "auto-1b8254eb17",
-      "date": "2026-12-07",
-      "tag": "词元工厂",
-      "title": "评测，正在成为端侧AI的“最后一公里”",
-      "lead": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
-      "paras": [
-        "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/515814.html"
-      }
-    },
-    {
-      "id": "auto-fb472107bd",
-      "date": "2026-12-07",
-      "tag": "词元工厂",
-      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
-      "lead": "算力基础设施发展迎来基于RSI的第三次跃迁",
-      "paras": [
-        "算力基础设施发展迎来基于RSI的第三次跃迁",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-07。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/515803.html"
       }
     }
   ]
