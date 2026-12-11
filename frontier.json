@@ -1,10 +1,157 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-15e3ec84fb",
+      "date": "2026-12-11",
+      "tag": "前沿观察",
+      "title": "Easing power grid congestion",
+      "lead": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "paras": [
+        "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+        "这条由 Google DeepMind 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      }
+    },
+    {
+      "id": "auto-66c9af6269",
+      "date": "2026-12-11",
+      "tag": "智能体",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "lead": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "paras": [
+        "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+      }
+    },
+    {
+      "id": "auto-d9d656b6b6",
+      "date": "2026-12-11",
+      "tag": "词元工厂",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "lead": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "paras": [
+        "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+      }
+    },
+    {
+      "id": "auto-e88bac4045",
+      "date": "2026-12-11",
+      "tag": "前沿观察",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "lead": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and com…",
+      "paras": [
+        "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. Explore seven Microsoft papers selected for oral presentation. The post Research Shaping the Future of AI: Microsoft at NeurIPS 2026 appeared first on Microsoft Research .",
+        "这条由 Microsoft Research 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "Microsoft Research",
+        "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
+      }
+    },
+    {
+      "id": "auto-6e0543aa38",
+      "date": "2026-12-11",
+      "tag": "评测",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "lead": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This sa…",
+      "paras": [
+        "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon through an analysis of 40 papers on gender and racial bias in generative AI resume screening. Although these studies address the same broad research question and rely on similar methods, they reach strikingly different conclusions. To understand this divergence, we adapt recent work on integrative experi…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
+      "attach": [
+        "w16d1",
+        "w16d5",
+        "w19d4"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.15599"
+      }
+    },
+    {
+      "id": "auto-0fe1cb436b",
+      "date": "2026-12-11",
+      "tag": "前沿观察",
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "lead": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowle…",
+      "paras": [
+        "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in ChEBI into formal logic for rule-based and explainable chemical classification. ChEBI2Logic uses multi-shot LLM prompts with multiple feedback loops to generate and automatically validate logical definitions. As logical formalisms, ChEBI2Logic uses first-order logic (FOL) with TPTP syntax or ASP w…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.15625"
+      }
+    },
+    {
+      "id": "auto-ee6048121c",
+      "date": "2026-12-11",
+      "tag": "多模态",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "lead": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform…",
+      "paras": [
+        "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, la…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
+      "attach": [
+        "w15d3",
+        "w15d4",
+        "w15d5"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.15631"
+      }
+    },
     {
       "id": "auto-2c2198104b",
       "date": "2026-12-10",
@@ -612,153 +759,6 @@
       "source": {
         "label": "OpenAI",
         "url": "https://openai.com/index/vulnerability-response-with-ai"
-      }
-    },
-    {
-      "id": "auto-a12b28ec75",
-      "date": "2026-12-08",
-      "tag": "前沿观察",
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "lead": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-      "paras": [
-        "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
-      }
-    },
-    {
-      "id": "auto-36cc121328",
-      "date": "2026-12-08",
-      "tag": "智能体",
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "lead": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate…",
-      "paras": [
-        "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
-      }
-    },
-    {
-      "id": "auto-32d00ef162",
-      "date": "2026-12-08",
-      "tag": "智能体",
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "lead": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And…",
-      "paras": [
-        "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
-      }
-    },
-    {
-      "id": "auto-728a74ca6b",
-      "date": "2026-12-08",
-      "tag": "前沿观察",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "lead": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "paras": [
-        "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
-      }
-    },
-    {
-      "id": "auto-99463e088e",
-      "date": "2026-12-08",
-      "tag": "产品与组织",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "lead": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "paras": [
-        "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
-      "attach": [
-        "w19d5",
-        "w22d3",
-        "w23d3"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/millennium-expands-openai-access"
-      }
-    },
-    {
-      "id": "auto-88b3b471e9",
-      "date": "2026-12-08",
-      "tag": "前沿观察",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "lead": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout fro…",
-      "paras": [
-        "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
-      }
-    },
-    {
-      "id": "auto-67661b12a7",
-      "date": "2026-12-08",
-      "tag": "多模态",
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "lead": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-      "paras": [
-        "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
-      "attach": [
-        "w15d3",
-        "w15d4",
-        "w15d5"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
       }
     }
   ]
