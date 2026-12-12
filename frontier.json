@@ -1,10 +1,199 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-131df212f8",
+      "date": "2026-12-12",
+      "tag": "具身与机器人",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "lead": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "paras": [
+        "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-12。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
+      "attach": [
+        "w15d3",
+        "w15d5",
+        "w21d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+      }
+    },
+    {
+      "id": "auto-08a65255f8",
+      "date": "2026-12-11",
+      "tag": "前沿观察",
+      "title": "Introducing GPT‑6.3 Astra",
+      "lead": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "paras": [
+        "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      }
+    },
+    {
+      "id": "auto-1224ea2b1c",
+      "date": "2026-12-11",
+      "tag": "专才与安全",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "lead": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "paras": [
+        "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      }
+    },
+    {
+      "id": "auto-3d571d4198",
+      "date": "2026-12-11",
+      "tag": "前沿观察",
+      "title": "Why dim software factories are the way forward",
+      "lead": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers we…",
+      "paras": [
+        "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+      }
+    },
+    {
+      "id": "auto-7c75be24ee",
+      "date": "2026-12-11",
+      "tag": "词元工厂",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "lead": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "paras": [
+        "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+      }
+    },
+    {
+      "id": "auto-ce15ce74b3",
+      "date": "2026-12-11",
+      "tag": "词元工厂",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "lead": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "paras": [
+        "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+      }
+    },
+    {
+      "id": "auto-6ec5663827",
+      "date": "2026-12-11",
+      "tag": "前沿观察",
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "lead": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+      "paras": [
+        "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/516554.html"
+      }
+    },
+    {
+      "id": "auto-6970b9a501",
+      "date": "2026-12-11",
+      "tag": "前沿观察",
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "lead": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
+      "paras": [
+        "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/516523.html"
+      }
+    },
+    {
+      "id": "auto-16466243d6",
+      "date": "2026-12-11",
+      "tag": "智能体",
+      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+      "lead": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
+      "paras": [
+        "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/516501.html"
+      }
+    },
     {
       "id": "auto-15e3ec84fb",
       "date": "2026-12-11",
@@ -570,195 +759,6 @@
       "source": {
         "label": "MIT Technology Review",
         "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
-      }
-    },
-    {
-      "id": "auto-8fa6c36595",
-      "date": "2026-12-09",
-      "tag": "智能体",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "lead": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "paras": [
-        "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
-      }
-    },
-    {
-      "id": "auto-8376eb5e6e",
-      "date": "2026-12-09",
-      "tag": "前沿观察",
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "lead": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
-      "paras": [
-        "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/516225.html"
-      }
-    },
-    {
-      "id": "auto-04900533b9",
-      "date": "2026-12-09",
-      "tag": "开放权重",
-      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
-      "lead": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
-      "paras": [
-        "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "开放权重不等于随便用；许可、激活参数、显存和吞吐，决定它是不是真的「用得起」。",
-      "attach": [
-        "w16d1",
-        "w13d5",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/516163.html"
-      }
-    },
-    {
-      "id": "auto-79e90f7e76",
-      "date": "2026-12-09",
-      "tag": "评测",
-      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
-      "lead": "代码能力专项TOP10 国模仅剩MiniMax M4",
-      "paras": [
-        "代码能力专项TOP10 国模仅剩MiniMax M4",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
-      "attach": [
-        "w16d1",
-        "w16d5",
-        "w19d4"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/516144.html"
-      }
-    },
-    {
-      "id": "auto-77363011d6",
-      "date": "2026-12-09",
-      "tag": "多模态",
-      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
-      "lead": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
-      "paras": [
-        "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
-      "attach": [
-        "w15d3",
-        "w15d4",
-        "w15d5"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/516116.html"
-      }
-    },
-    {
-      "id": "auto-e2897f085e",
-      "date": "2026-12-09",
-      "tag": "评测",
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "lead": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empath…",
-      "paras": [
-        "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with the structural tension between optimizing empathy and maintaining factual accuracy, often leading to ungrounded medical advice, sycophantic compliance, or cold, preachy refusals. To address these challenges, this paper presents a safety-gated, dual-pillar quantitative evaluation framework. Our approach decouples evaluation into clinical integrity (SI…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
-      "attach": [
-        "w16d1",
-        "w16d5",
-        "w19d4"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.11759"
-      }
-    },
-    {
-      "id": "auto-464c94a34b",
-      "date": "2026-12-09",
-      "tag": "智能体",
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "lead": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route se…",
-      "paras": [
-        "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. That treatment was not established: no trajectory contains a post-route measurement, the agent-callable STA tool returns pre-route metrics only, and final post-route results come from an evaluation flow the agent never sees. We therefore make no causal claim about feedback visibility; \"visible\" and \"…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.11765"
-      }
-    },
-    {
-      "id": "auto-534999569d",
-      "date": "2026-12-09",
-      "tag": "智能体",
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "lead": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UA…",
-      "paras": [
-        "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational risk. We propose a graph-grounded, physics-aware multimodal agentic framework that combines three evidence streams: structured visual claims from a fine-tuned YOLO model and a vision-language model adapted through Many-Shot In-Context Learning; an expert-curated knowledge graph of components, defects, severities, failure modes, engineering standards, risks, and maintenance actions; and physics-info…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.11766"
-      }
-    },
-    {
-      "id": "auto-2f71dd2835",
-      "date": "2026-12-08",
-      "tag": "专才与安全",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "lead": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "paras": [
-        "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-08。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/vulnerability-response-with-ai"
       }
     }
   ]
