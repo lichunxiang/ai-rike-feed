@@ -6,6 +6,111 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-af2a14ebc7",
+      "date": "2026-12-13",
+      "tag": "产品与组织",
+      "title": "Next year, Apple could launch smart glasses and so many iPhones",
+      "lead": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "paras": [
+        "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-13。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
+      "attach": [
+        "w19d5",
+        "w22d3",
+        "w23d3"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+      }
+    },
+    {
+      "id": "auto-0af1dc4a77",
+      "date": "2026-12-13",
+      "tag": "专才与安全",
+      "title": "Claude users’ biggest request is AI safety",
+      "lead": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "paras": [
+        "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-13。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+      }
+    },
+    {
+      "id": "auto-9f49815e9e",
+      "date": "2026-12-13",
+      "tag": "多模态",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "lead": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "paras": [
+        "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-13。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
+      "attach": [
+        "w15d3",
+        "w15d4",
+        "w15d5"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+      }
+    },
+    {
+      "id": "auto-e91c368929",
+      "date": "2026-12-13",
+      "tag": "词元工厂",
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "lead": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+      "paras": [
+        "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-13。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/516849.html"
+      }
+    },
+    {
+      "id": "auto-27af709982",
+      "date": "2026-12-13",
+      "tag": "前沿观察",
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "lead": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+      "paras": [
+        "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-13。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/516837.html"
+      }
+    },
+    {
       "id": "auto-51591ad920",
       "date": "2026-12-12",
       "tag": "产品与组织",
@@ -654,111 +759,6 @@
       "source": {
         "label": "arXiv cs.AI",
         "url": "https://arxiv.org/abs/2612.13797"
-      }
-    },
-    {
-      "id": "auto-65397e2fed",
-      "date": "2026-12-10",
-      "tag": "具身与机器人",
-      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
-      "lead": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep…",
-      "paras": [
-        "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short assessment of a reader can save when the system's model of that reader is wrong. We pose comprehension as a decision problem under uncertainty about what a reader knows, with the outcome fixed first: the active time needed to reach a stated quality, unaided, at a delay, on changed problems. Thirteen elementary propositions give conditional bounds. On eight published proof graph…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
-      "attach": [
-        "w15d3",
-        "w15d5",
-        "w21d1"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.13798"
-      }
-    },
-    {
-      "id": "auto-b7d5e50113",
-      "date": "2026-12-10",
-      "tag": "评测",
-      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
-      "lead": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical…",
-      "paras": [
-        "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These criteria help enterprises shortlist techniques worth evaluating. To our surprise, a GRM method based on GaussianCopula itself remains competitive on quality and runtime across many datasets.",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
-      "attach": [
-        "w16d1",
-        "w16d5",
-        "w19d4"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.13814"
-      }
-    },
-    {
-      "id": "auto-9569cb6e15",
-      "date": "2026-12-10",
-      "tag": "前沿观察",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "lead": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "paras": [
-        "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
-      }
-    },
-    {
-      "id": "auto-7313f50f91",
-      "date": "2026-12-10",
-      "tag": "词元工厂",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "lead": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "paras": [
-        "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
-      }
-    },
-    {
-      "id": "auto-1a79fe43b8",
-      "date": "2026-12-09",
-      "tag": "前沿观察",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "lead": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "paras": [
-        "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/violence-interventions-in-chatgpt"
       }
     }
   ]
