@@ -1,10 +1,94 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-51591ad920",
+      "date": "2026-12-12",
+      "tag": "产品与组织",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "lead": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "paras": [
+        "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-12。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
+      "attach": [
+        "w19d5",
+        "w22d3",
+        "w23d3"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+      }
+    },
+    {
+      "id": "auto-ee1018f779",
+      "date": "2026-12-12",
+      "tag": "专才与安全",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "lead": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts…",
+      "paras": [
+        "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-12。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+      }
+    },
+    {
+      "id": "auto-8c1aab9e06",
+      "date": "2026-12-12",
+      "tag": "前沿观察",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "lead": "OpenAI reportedly missed most of its revenue targets in November.",
+      "paras": [
+        "OpenAI reportedly missed most of its revenue targets in November.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-12。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+      }
+    },
+    {
+      "id": "auto-63f0c81053",
+      "date": "2026-12-12",
+      "tag": "词元工厂",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "lead": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "paras": [
+        "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-12。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/516705.html"
+      }
+    },
     {
       "id": "auto-131df212f8",
       "date": "2026-12-12",
@@ -675,90 +759,6 @@
       "source": {
         "label": "OpenAI",
         "url": "https://openai.com/index/violence-interventions-in-chatgpt"
-      }
-    },
-    {
-      "id": "auto-d5e132b751",
-      "date": "2026-12-09",
-      "tag": "智能体",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "lead": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "paras": [
-        "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-      }
-    },
-    {
-      "id": "auto-4ac856a570",
-      "date": "2026-12-09",
-      "tag": "前沿观察",
-      "title": "How much water and electricity does AI use?",
-      "lead": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "paras": [
-        "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-      }
-    },
-    {
-      "id": "auto-c198a0b6dd",
-      "date": "2026-12-09",
-      "tag": "前沿观察",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "lead": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might…",
-      "paras": [
-        "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
-      }
-    },
-    {
-      "id": "auto-ef7d96d665",
-      "date": "2026-12-09",
-      "tag": "前沿观察",
-      "title": "Fraud prevention as a catalyst for growth",
-      "lead": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. I…",
-      "paras": [
-        "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-09。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
       }
     }
   ]
