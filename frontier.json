@@ -1,10 +1,325 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-ea43a87d47",
+      "date": "2026-12-15",
+      "tag": "具身与机器人",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "lead": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will…",
+      "paras": [
+        "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
+      "attach": [
+        "w15d3",
+        "w15d5",
+        "w21d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+      }
+    },
+    {
+      "id": "auto-51b3605fff",
+      "date": "2026-12-15",
+      "tag": "智能体",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "lead": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "paras": [
+        "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+      }
+    },
+    {
+      "id": "auto-3a5b92d313",
+      "date": "2026-12-15",
+      "tag": "前沿观察",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "lead": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "paras": [
+        "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+      }
+    },
+    {
+      "id": "auto-a1c437003c",
+      "date": "2026-12-15",
+      "tag": "词元工厂",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "lead": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "paras": [
+        "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+      }
+    },
+    {
+      "id": "auto-e92268f4e9",
+      "date": "2026-12-15",
+      "tag": "评测",
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "lead": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability g…",
+      "paras": [
+        "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
+      "attach": [
+        "w16d1",
+        "w16d5",
+        "w19d4"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.19048"
+      }
+    },
+    {
+      "id": "auto-6096108c76",
+      "date": "2026-12-15",
+      "tag": "词元工厂",
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "lead": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integratio…",
+      "paras": [
+        "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what must remain intact. We turn an audit or production finding into a scoped correction, regression-test the resulting checkpoint, and return it with the evidence needed to accept, revise, or reject it. We a…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.19057"
+      }
+    },
+    {
+      "id": "auto-7b1e4ed698",
+      "date": "2026-12-15",
+      "tag": "智能体",
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "lead": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastru…",
+      "paras": [
+        "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans or isolated execution, leaving coordination in shared environments insufficiently tested. We present CloudGym, a benchmark for evaluating cloud management agents in live, shared cloud infrastructure, with 102 cases spanning 19 AWS services and 65 resource types. Each case introduces controlled conc…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.19067"
+      }
+    },
+    {
+      "id": "auto-c1f8fdd120",
+      "date": "2026-12-14",
+      "tag": "前沿观察",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "lead": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "paras": [
+        "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-14。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/norad-tracks-santa-2026"
+      }
+    },
+    {
+      "id": "auto-673be83948",
+      "date": "2026-12-14",
+      "tag": "多模态",
+      "title": "Meet Skydive",
+      "lead": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "paras": [
+        "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-14。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
+      "attach": [
+        "w15d3",
+        "w15d4",
+        "w15d5"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/meet-skydive"
+      }
+    },
+    {
+      "id": "auto-e4baf24941",
+      "date": "2026-12-14",
+      "tag": "词元工厂",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "lead": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "paras": [
+        "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-14。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/preserving-human-understanding"
+      }
+    },
+    {
+      "id": "auto-d4d17b9ce7",
+      "date": "2026-12-14",
+      "tag": "前沿观察",
+      "title": "We might be easier to clone than we think",
+      "lead": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone cal…",
+      "paras": [
+        "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-14。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+      }
+    },
+    {
+      "id": "auto-dcf04e3bc6",
+      "date": "2026-12-14",
+      "tag": "专才与安全",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "lead": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliab…",
+      "paras": [
+        "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails. The post Small model edits can remove AI refusal behavior, but a training-based defense persists appeared first on Microsoft Research .",
+        "这条由 Microsoft Research 的公开 RSS 自动抓取，日期为 2026-12-14。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "Microsoft Research",
+        "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+      }
+    },
+    {
+      "id": "auto-ce558b2c72",
+      "date": "2026-12-14",
+      "tag": "前沿观察",
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "lead": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "paras": [
+        "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-14。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/517224.html"
+      }
+    },
+    {
+      "id": "auto-f32b0cfe6c",
+      "date": "2026-12-14",
+      "tag": "产品与组织",
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "lead": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+      "paras": [
+        "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-14。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
+      "attach": [
+        "w19d5",
+        "w22d3",
+        "w23d3"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/517193.html"
+      }
+    },
+    {
+      "id": "auto-cc4ba64f72",
+      "date": "2026-12-14",
+      "tag": "前沿观察",
+      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+      "lead": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+      "paras": [
+        "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-14。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/517161.html"
+      }
+    },
     {
       "id": "auto-25f8bebb28",
       "date": "2026-12-14",
@@ -444,321 +759,6 @@
       "source": {
         "label": "量子位",
         "url": "https://www.qbitai.com/2026/12/516523.html"
-      }
-    },
-    {
-      "id": "auto-16466243d6",
-      "date": "2026-12-11",
-      "tag": "智能体",
-      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-      "lead": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-      "paras": [
-        "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/516501.html"
-      }
-    },
-    {
-      "id": "auto-15e3ec84fb",
-      "date": "2026-12-11",
-      "tag": "前沿观察",
-      "title": "Easing power grid congestion",
-      "lead": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "paras": [
-        "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-        "这条由 Google DeepMind 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
-      }
-    },
-    {
-      "id": "auto-66c9af6269",
-      "date": "2026-12-11",
-      "tag": "智能体",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "lead": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "paras": [
-        "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
-      }
-    },
-    {
-      "id": "auto-d9d656b6b6",
-      "date": "2026-12-11",
-      "tag": "词元工厂",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "lead": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "paras": [
-        "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
-      }
-    },
-    {
-      "id": "auto-e88bac4045",
-      "date": "2026-12-11",
-      "tag": "前沿观察",
-      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
-      "lead": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and com…",
-      "paras": [
-        "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. Explore seven Microsoft papers selected for oral presentation. The post Research Shaping the Future of AI: Microsoft at NeurIPS 2026 appeared first on Microsoft Research .",
-        "这条由 Microsoft Research 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "Microsoft Research",
-        "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
-      }
-    },
-    {
-      "id": "auto-6e0543aa38",
-      "date": "2026-12-11",
-      "tag": "评测",
-      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-      "lead": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This sa…",
-      "paras": [
-        "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon through an analysis of 40 papers on gender and racial bias in generative AI resume screening. Although these studies address the same broad research question and rely on similar methods, they reach strikingly different conclusions. To understand this divergence, we adapt recent work on integrative experi…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
-      "attach": [
-        "w16d1",
-        "w16d5",
-        "w19d4"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.15599"
-      }
-    },
-    {
-      "id": "auto-0fe1cb436b",
-      "date": "2026-12-11",
-      "tag": "前沿观察",
-      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "lead": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowle…",
-      "paras": [
-        "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in ChEBI into formal logic for rule-based and explainable chemical classification. ChEBI2Logic uses multi-shot LLM prompts with multiple feedback loops to generate and automatically validate logical definitions. As logical formalisms, ChEBI2Logic uses first-order logic (FOL) with TPTP syntax or ASP w…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.15625"
-      }
-    },
-    {
-      "id": "auto-ee6048121c",
-      "date": "2026-12-11",
-      "tag": "多模态",
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "lead": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform…",
-      "paras": [
-        "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, la…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
-      "attach": [
-        "w15d3",
-        "w15d4",
-        "w15d5"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.15631"
-      }
-    },
-    {
-      "id": "auto-2c2198104b",
-      "date": "2026-12-10",
-      "tag": "前沿观察",
-      "title": "Investing in San Francisco",
-      "lead": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "paras": [
-        "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/investing-in-san-francisco-housing"
-      }
-    },
-    {
-      "id": "auto-7786d2bdaf",
-      "date": "2026-12-10",
-      "tag": "前沿观察",
-      "title": "Honoring human rights defenders",
-      "lead": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "paras": [
-        "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/honoring-human-rights-defenders"
-      }
-    },
-    {
-      "id": "auto-dafe551779",
-      "date": "2026-12-10",
-      "tag": "专才与安全",
-      "title": "Additional privacy information for Australian users",
-      "lead": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "paras": [
-        "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/policies/au-privacy-information"
-      }
-    },
-    {
-      "id": "auto-9d16164b7c",
-      "date": "2026-12-10",
-      "tag": "前沿观察",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "lead": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "paras": [
-        "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-        "这条由 Google DeepMind 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-      }
-    },
-    {
-      "id": "auto-080b87281c",
-      "date": "2026-12-10",
-      "tag": "词元工厂",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "lead": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "paras": [
-        "The embattled Nvidia CEO testified in Congress for the third time this month.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
-      }
-    },
-    {
-      "id": "auto-2bbabcecbf",
-      "date": "2026-12-10",
-      "tag": "前沿观察",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "lead": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "paras": [
-        "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
-      }
-    },
-    {
-      "id": "auto-38b8ae643f",
-      "date": "2026-12-10",
-      "tag": "前沿观察",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "lead": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "paras": [
-        "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-10。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
       }
     }
   ]
