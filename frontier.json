@@ -1,10 +1,199 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-1f347251ea",
+      "date": "2026-12-16",
+      "tag": "前沿观察",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "lead": "Muse app will be available only on iOS in India at launch",
+      "paras": [
+        "Muse app will be available only on iOS in India at launch",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+      }
+    },
+    {
+      "id": "auto-3aa06c839e",
+      "date": "2026-12-15",
+      "tag": "前沿观察",
+      "title": "The judgement bubble",
+      "lead": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "paras": [
+        "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/the-judgement-bubble"
+      }
+    },
+    {
+      "id": "auto-1ee962f758",
+      "date": "2026-12-15",
+      "tag": "专才与安全",
+      "title": "Dynamic Weird Machine Programming",
+      "lead": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "paras": [
+        "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming"
+      }
+    },
+    {
+      "id": "auto-69bda0c71a",
+      "date": "2026-12-15",
+      "tag": "智能体",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "lead": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "paras": [
+        "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/enterprise-ai-in-2027"
+      }
+    },
+    {
+      "id": "auto-3e75f53aaf",
+      "date": "2026-12-15",
+      "tag": "专才与安全",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "lead": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "paras": [
+        "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+      }
+    },
+    {
+      "id": "auto-78048fc4f4",
+      "date": "2026-12-15",
+      "tag": "专才与安全",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "lead": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "paras": [
+        "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+      }
+    },
+    {
+      "id": "auto-bcfa0b2f52",
+      "date": "2026-12-15",
+      "tag": "前沿观察",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "lead": "商汤SenseNova 6.9 Flash",
+      "paras": [
+        "商汤SenseNova 6.9 Flash",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/517454.html"
+      }
+    },
+    {
+      "id": "auto-97e34f2d0c",
+      "date": "2026-12-15",
+      "tag": "具身与机器人",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "lead": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+      "paras": [
+        "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
+      "attach": [
+        "w15d3",
+        "w15d5",
+        "w21d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/517395.html"
+      }
+    },
+    {
+      "id": "auto-2fb61e5733",
+      "date": "2026-12-15",
+      "tag": "具身与机器人",
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "lead": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+      "paras": [
+        "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
+      "attach": [
+        "w15d3",
+        "w15d5",
+        "w21d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/517377.html"
+      }
+    },
     {
       "id": "auto-ea43a87d47",
       "date": "2026-12-15",
@@ -570,195 +759,6 @@
       "source": {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-      }
-    },
-    {
-      "id": "auto-63f0c81053",
-      "date": "2026-12-12",
-      "tag": "词元工厂",
-      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-      "lead": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
-      "paras": [
-        "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-12。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/516705.html"
-      }
-    },
-    {
-      "id": "auto-131df212f8",
-      "date": "2026-12-12",
-      "tag": "具身与机器人",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "lead": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "paras": [
-        "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-12。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
-      "attach": [
-        "w15d3",
-        "w15d5",
-        "w21d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-      }
-    },
-    {
-      "id": "auto-08a65255f8",
-      "date": "2026-12-11",
-      "tag": "前沿观察",
-      "title": "Introducing GPT‑6.3 Astra",
-      "lead": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "paras": [
-        "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-      }
-    },
-    {
-      "id": "auto-1224ea2b1c",
-      "date": "2026-12-11",
-      "tag": "专才与安全",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "lead": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "paras": [
-        "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-      }
-    },
-    {
-      "id": "auto-3d571d4198",
-      "date": "2026-12-11",
-      "tag": "前沿观察",
-      "title": "Why dim software factories are the way forward",
-      "lead": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers we…",
-      "paras": [
-        "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
-      }
-    },
-    {
-      "id": "auto-7c75be24ee",
-      "date": "2026-12-11",
-      "tag": "词元工厂",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "lead": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "paras": [
-        "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
-      }
-    },
-    {
-      "id": "auto-ce15ce74b3",
-      "date": "2026-12-11",
-      "tag": "词元工厂",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "lead": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "paras": [
-        "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
-      }
-    },
-    {
-      "id": "auto-6ec5663827",
-      "date": "2026-12-11",
-      "tag": "前沿观察",
-      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-      "lead": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-      "paras": [
-        "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/516554.html"
-      }
-    },
-    {
-      "id": "auto-6970b9a501",
-      "date": "2026-12-11",
-      "tag": "前沿观察",
-      "title": "刚刚，OpenAI被曝解散了数学团队",
-      "lead": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
-      "paras": [
-        "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-11。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/516523.html"
       }
     }
   ]
