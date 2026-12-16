@@ -6,6 +6,300 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-1547af384b",
+      "date": "2026-12-16",
+      "tag": "前沿观察",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "lead": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "paras": [
+        "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+      }
+    },
+    {
+      "id": "auto-25ccf4e9a9",
+      "date": "2026-12-16",
+      "tag": "专才与安全",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "lead": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "paras": [
+        "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+      }
+    },
+    {
+      "id": "auto-61bbd28db5",
+      "date": "2026-12-16",
+      "tag": "前沿观察",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "lead": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding f…",
+      "paras": [
+        "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+      }
+    },
+    {
+      "id": "auto-f2f2653696",
+      "date": "2026-12-16",
+      "tag": "产业落地",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "lead": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT…",
+      "paras": [
+        "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
+      "attach": [
+        "w21d1",
+        "w23d1",
+        "w19d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+      }
+    },
+    {
+      "id": "auto-bd6b35933a",
+      "date": "2026-12-16",
+      "tag": "专才与安全",
+      "title": "Making data security an advantage in the AI era",
+      "lead": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand thei…",
+      "paras": [
+        "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+      }
+    },
+    {
+      "id": "auto-9a55741495",
+      "date": "2026-12-16",
+      "tag": "专才与安全",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "lead": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers t…",
+      "paras": [
+        "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+      }
+    },
+    {
+      "id": "auto-f83f682e2a",
+      "date": "2026-12-16",
+      "tag": "词元工厂",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "lead": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "paras": [
+        "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+      }
+    },
+    {
+      "id": "auto-7ccd399b3d",
+      "date": "2026-12-16",
+      "tag": "前沿观察",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "lead": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "paras": [
+        "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+      }
+    },
+    {
+      "id": "auto-65b489ab61",
+      "date": "2026-12-16",
+      "tag": "前沿观察",
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "lead": "早4个月的RabbitVis：能拆122层，还省一半钱",
+      "paras": [
+        "早4个月的RabbitVis：能拆122层，还省一半钱",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/517585.html"
+      }
+    },
+    {
+      "id": "auto-719699968e",
+      "date": "2026-12-16",
+      "tag": "前沿观察",
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "lead": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+      "paras": [
+        "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/517538.html"
+      }
+    },
+    {
+      "id": "auto-1b52585b71",
+      "date": "2026-12-16",
+      "tag": "前沿观察",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "lead": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+      "paras": [
+        "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/517531.html"
+      }
+    },
+    {
+      "id": "auto-79622fdcf2",
+      "date": "2026-12-16",
+      "tag": "智能体",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "lead": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-au…",
+      "paras": [
+        "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditabili…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.22966"
+      }
+    },
+    {
+      "id": "auto-2d1b5cc8cc",
+      "date": "2026-12-16",
+      "tag": "智能体",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "lead": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by ge…",
+      "paras": [
+        "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted edits from each cluster. Successful clusters reinforce effective behavior, while failure clusters p…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.22969"
+      }
+    },
+    {
+      "id": "auto-3f3b4b94be",
+      "date": "2026-12-16",
+      "tag": "智能体",
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "lead": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a co…",
+      "paras": [
+        "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification. For 45 tasks, we additionally provide natural-language states and bounded symbolic actions while preserving the initial scenarios, game rules, and goals. Across five evaluated models, changing the…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.22981"
+      }
+    },
+    {
       "id": "auto-1f347251ea",
       "date": "2026-12-16",
       "tag": "前沿观察",
@@ -465,300 +759,6 @@
       "source": {
         "label": "量子位",
         "url": "https://www.qbitai.com/2026/12/517224.html"
-      }
-    },
-    {
-      "id": "auto-f32b0cfe6c",
-      "date": "2026-12-14",
-      "tag": "产品与组织",
-      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
-      "lead": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
-      "paras": [
-        "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-14。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
-      "attach": [
-        "w19d5",
-        "w22d3",
-        "w23d3"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/517193.html"
-      }
-    },
-    {
-      "id": "auto-cc4ba64f72",
-      "date": "2026-12-14",
-      "tag": "前沿观察",
-      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
-      "lead": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
-      "paras": [
-        "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-14。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/517161.html"
-      }
-    },
-    {
-      "id": "auto-25f8bebb28",
-      "date": "2026-12-14",
-      "tag": "产品与组织",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "lead": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try…",
-      "paras": [
-        "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-14。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
-      "attach": [
-        "w19d5",
-        "w22d3",
-        "w23d3"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
-      }
-    },
-    {
-      "id": "auto-c7aac33e80",
-      "date": "2026-12-14",
-      "tag": "智能体",
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "lead": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the…",
-      "paras": [
-        "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic-stratified extension of 40 anchor declarations. The audit examines statement, assumption, definitional, bridge, and use fidelity. All 45 cases in the frozen primary record were below severity 2. Amo…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-14。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.17398"
-      }
-    },
-    {
-      "id": "auto-45d2e5effe",
-      "date": "2026-12-14",
-      "tag": "智能体",
-      "title": "LLMs as Automated Trading Strategy Generators",
-      "lead": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and lim…",
-      "paras": [
-        "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates numerical computation to code-execution tools, produces paired solution representations, a human-readable specification and corresponding machine-executable code, and explores the solution space thr…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-14。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.17405"
-      }
-    },
-    {
-      "id": "auto-0440c5983e",
-      "date": "2026-12-14",
-      "tag": "评测",
-      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "lead": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer doe…",
-      "paras": [
-        "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer correctness rates are 83% and 80%, respectively, while their end-to-end traceability success rates under the frozen evaluation protocol are 90% and 4%. Further analysis shows that the dominant failure in the latter configuration is not a collapse in…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-14。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
-      "attach": [
-        "w16d1",
-        "w16d5",
-        "w19d4"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.17422"
-      }
-    },
-    {
-      "id": "auto-af2a14ebc7",
-      "date": "2026-12-13",
-      "tag": "产品与组织",
-      "title": "Next year, Apple could launch smart glasses and so many iPhones",
-      "lead": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "paras": [
-        "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-13。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
-      "attach": [
-        "w19d5",
-        "w22d3",
-        "w23d3"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
-      }
-    },
-    {
-      "id": "auto-0af1dc4a77",
-      "date": "2026-12-13",
-      "tag": "专才与安全",
-      "title": "Claude users’ biggest request is AI safety",
-      "lead": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "paras": [
-        "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-13。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
-      }
-    },
-    {
-      "id": "auto-9f49815e9e",
-      "date": "2026-12-13",
-      "tag": "多模态",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "lead": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "paras": [
-        "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-13。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
-      "attach": [
-        "w15d3",
-        "w15d4",
-        "w15d5"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
-      }
-    },
-    {
-      "id": "auto-e91c368929",
-      "date": "2026-12-13",
-      "tag": "词元工厂",
-      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
-      "lead": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
-      "paras": [
-        "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-13。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/516849.html"
-      }
-    },
-    {
-      "id": "auto-27af709982",
-      "date": "2026-12-13",
-      "tag": "前沿观察",
-      "title": "OpenAI证明π与e代数独立，只用21页",
-      "lead": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
-      "paras": [
-        "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-13。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/516837.html"
-      }
-    },
-    {
-      "id": "auto-51591ad920",
-      "date": "2026-12-12",
-      "tag": "产品与组织",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "lead": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "paras": [
-        "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-12。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
-      "attach": [
-        "w19d5",
-        "w22d3",
-        "w23d3"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
-      }
-    },
-    {
-      "id": "auto-ee1018f779",
-      "date": "2026-12-12",
-      "tag": "专才与安全",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "lead": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts…",
-      "paras": [
-        "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-12。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-      }
-    },
-    {
-      "id": "auto-8c1aab9e06",
-      "date": "2026-12-12",
-      "tag": "前沿观察",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "lead": "OpenAI reportedly missed most of its revenue targets in November.",
-      "paras": [
-        "OpenAI reportedly missed most of its revenue targets in November.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-12。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
       }
     }
   ]
