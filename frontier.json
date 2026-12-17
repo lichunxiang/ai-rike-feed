@@ -6,6 +6,153 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-c1580fd0a9",
+      "date": "2026-12-17",
+      "tag": "前沿观察",
+      "title": "Global post-election report",
+      "lead": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "paras": [
+        "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/global-post-election-report"
+      }
+    },
+    {
+      "id": "auto-ff1842143a",
+      "date": "2026-12-17",
+      "tag": "专才与安全",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "lead": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "paras": [
+        "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+      }
+    },
+    {
+      "id": "auto-5fc6ff3a40",
+      "date": "2026-12-17",
+      "tag": "词元工厂",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "lead": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "paras": [
+        "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+      }
+    },
+    {
+      "id": "auto-ccf803c086",
+      "date": "2026-12-17",
+      "tag": "词元工厂",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "lead": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "paras": [
+        "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+      }
+    },
+    {
+      "id": "auto-128bd515cb",
+      "date": "2026-12-17",
+      "tag": "词元工厂",
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "lead": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+      "paras": [
+        "威云创达以空间智能与异构算力底座支撑物理AI落地",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/517786.html"
+      }
+    },
+    {
+      "id": "auto-fda5c05544",
+      "date": "2026-12-17",
+      "tag": "具身与机器人",
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
+      "lead": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+      "paras": [
+        "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
+      "attach": [
+        "w15d3",
+        "w15d5",
+        "w21d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/517780.html"
+      }
+    },
+    {
+      "id": "auto-4feef20bc0",
+      "date": "2026-12-17",
+      "tag": "具身与机器人",
+      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+      "lead": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
+      "paras": [
+        "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
+      "attach": [
+        "w15d3",
+        "w15d5",
+        "w21d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/517693.html"
+      }
+    },
+    {
       "id": "auto-e5b4c6df88",
       "date": "2026-12-17",
       "tag": "产品与组织",
@@ -612,153 +759,6 @@
       "source": {
         "label": "量子位",
         "url": "https://www.qbitai.com/2026/12/517454.html"
-      }
-    },
-    {
-      "id": "auto-97e34f2d0c",
-      "date": "2026-12-15",
-      "tag": "具身与机器人",
-      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-      "lead": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
-      "paras": [
-        "世界模型不必二选一，群核开始批量生产机器人训练教材。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
-      "attach": [
-        "w15d3",
-        "w15d5",
-        "w21d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/517395.html"
-      }
-    },
-    {
-      "id": "auto-2fb61e5733",
-      "date": "2026-12-15",
-      "tag": "具身与机器人",
-      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-      "lead": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
-      "paras": [
-        "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
-      "attach": [
-        "w15d3",
-        "w15d5",
-        "w21d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/517377.html"
-      }
-    },
-    {
-      "id": "auto-ea43a87d47",
-      "date": "2026-12-15",
-      "tag": "具身与机器人",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "lead": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will…",
-      "paras": [
-        "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
-      "attach": [
-        "w15d3",
-        "w15d5",
-        "w21d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
-      }
-    },
-    {
-      "id": "auto-51b3605fff",
-      "date": "2026-12-15",
-      "tag": "智能体",
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "lead": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
-      "paras": [
-        "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
-      }
-    },
-    {
-      "id": "auto-3a5b92d313",
-      "date": "2026-12-15",
-      "tag": "前沿观察",
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "lead": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-      "paras": [
-        "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
-      }
-    },
-    {
-      "id": "auto-a1c437003c",
-      "date": "2026-12-15",
-      "tag": "词元工厂",
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "lead": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-      "paras": [
-        "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
-      }
-    },
-    {
-      "id": "auto-e92268f4e9",
-      "date": "2026-12-15",
-      "tag": "评测",
-      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-      "lead": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability g…",
-      "paras": [
-        "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
-      "attach": [
-        "w16d1",
-        "w16d5",
-        "w19d4"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.19048"
       }
     }
   ]
