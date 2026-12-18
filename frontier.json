@@ -1,10 +1,73 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-4d1624a541",
+      "date": "2026-12-18",
+      "tag": "前沿观察",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "lead": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "paras": [
+        "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+      }
+    },
+    {
+      "id": "auto-c70ef96f42",
+      "date": "2026-12-18",
+      "tag": "专才与安全",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "lead": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "paras": [
+        "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+      }
+    },
+    {
+      "id": "auto-c163c4a461",
+      "date": "2026-12-17",
+      "tag": "专才与安全",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "lead": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "paras": [
+        "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+      }
+    },
     {
       "id": "auto-c1580fd0a9",
       "date": "2026-12-17",
@@ -696,69 +759,6 @@
       "source": {
         "label": "OpenAI",
         "url": "https://openai.com/index/enterprise-ai-in-2027"
-      }
-    },
-    {
-      "id": "auto-3e75f53aaf",
-      "date": "2026-12-15",
-      "tag": "专才与安全",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "lead": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "paras": [
-        "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
-      }
-    },
-    {
-      "id": "auto-78048fc4f4",
-      "date": "2026-12-15",
-      "tag": "专才与安全",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "lead": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "paras": [
-        "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
-      }
-    },
-    {
-      "id": "auto-bcfa0b2f52",
-      "date": "2026-12-15",
-      "tag": "前沿观察",
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "lead": "商汤SenseNova 6.9 Flash",
-      "paras": [
-        "商汤SenseNova 6.9 Flash",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-15。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/517454.html"
       }
     }
   ]
