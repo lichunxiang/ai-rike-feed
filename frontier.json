@@ -6,6 +6,132 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-54598e7810",
+      "date": "2026-12-18",
+      "tag": "智能体",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "lead": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "paras": [
+        "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/human-oversight-of-ai-research"
+      }
+    },
+    {
+      "id": "auto-f8b78f9bdf",
+      "date": "2026-12-18",
+      "tag": "前沿观察",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "lead": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "paras": [
+        "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui"
+      }
+    },
+    {
+      "id": "auto-bb0b7a9e33",
+      "date": "2026-12-18",
+      "tag": "多模态",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "lead": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "paras": [
+        "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
+      "attach": [
+        "w15d3",
+        "w15d4",
+        "w15d5"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2"
+      }
+    },
+    {
+      "id": "auto-00ea9596e5",
+      "date": "2026-12-18",
+      "tag": "专才与安全",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "lead": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly power…",
+      "paras": [
+        "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+      }
+    },
+    {
+      "id": "auto-b60fbb7312",
+      "date": "2026-12-18",
+      "tag": "多模态",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "lead": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "paras": [
+        "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
+      "attach": [
+        "w15d3",
+        "w15d4",
+        "w15d5"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      }
+    },
+    {
+      "id": "auto-33101aef1c",
+      "date": "2026-12-18",
+      "tag": "前沿观察",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "lead": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+      "paras": [
+        "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/517984.html"
+      }
+    },
+    {
       "id": "auto-b2ad8ba98b",
       "date": "2026-12-18",
       "tag": "评测",
@@ -633,132 +759,6 @@
       "source": {
         "label": "量子位",
         "url": "https://www.qbitai.com/2026/12/517585.html"
-      }
-    },
-    {
-      "id": "auto-719699968e",
-      "date": "2026-12-16",
-      "tag": "前沿观察",
-      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-      "lead": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-      "paras": [
-        "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/517538.html"
-      }
-    },
-    {
-      "id": "auto-1b52585b71",
-      "date": "2026-12-16",
-      "tag": "前沿观察",
-      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-      "lead": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
-      "paras": [
-        "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/517531.html"
-      }
-    },
-    {
-      "id": "auto-79622fdcf2",
-      "date": "2026-12-16",
-      "tag": "智能体",
-      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "lead": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-au…",
-      "paras": [
-        "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditabili…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.22966"
-      }
-    },
-    {
-      "id": "auto-2d1b5cc8cc",
-      "date": "2026-12-16",
-      "tag": "智能体",
-      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "lead": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by ge…",
-      "paras": [
-        "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted edits from each cluster. Successful clusters reinforce effective behavior, while failure clusters p…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.22969"
-      }
-    },
-    {
-      "id": "auto-3f3b4b94be",
-      "date": "2026-12-16",
-      "tag": "智能体",
-      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "lead": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a co…",
-      "paras": [
-        "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification. For 45 tasks, we additionally provide natural-language states and bounded symbolic actions while preserving the initial scenarios, game rules, and goals. Across five evaluated models, changing the…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.22981"
-      }
-    },
-    {
-      "id": "auto-1f347251ea",
-      "date": "2026-12-16",
-      "tag": "前沿观察",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "lead": "Muse app will be available only on iOS in India at launch",
-      "paras": [
-        "Muse app will be available only on iOS in India at launch",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
       }
     }
   ]
