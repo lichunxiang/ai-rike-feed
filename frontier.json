@@ -1,10 +1,52 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-6970dc72ae",
+      "date": "2026-12-18",
+      "tag": "专才与安全",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "lead": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "paras": [
+        "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+      }
+    },
+    {
+      "id": "auto-b0a6995811",
+      "date": "2026-12-18",
+      "tag": "前沿观察",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "lead": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "paras": [
+        "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+      }
+    },
     {
       "id": "auto-54598e7810",
       "date": "2026-12-18",
@@ -717,48 +759,6 @@
       "source": {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
-      }
-    },
-    {
-      "id": "auto-7ccd399b3d",
-      "date": "2026-12-16",
-      "tag": "前沿观察",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "lead": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "paras": [
-        "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
-      }
-    },
-    {
-      "id": "auto-65b489ab61",
-      "date": "2026-12-16",
-      "tag": "前沿观察",
-      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-      "lead": "早4个月的RabbitVis：能拆122层，还省一半钱",
-      "paras": [
-        "早4个月的RabbitVis：能拆122层，还省一半钱",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/517585.html"
       }
     }
   ]
