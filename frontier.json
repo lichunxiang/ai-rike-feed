@@ -6,6 +6,69 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-6f6076fcce",
+      "date": "2026-12-19",
+      "tag": "前沿观察",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "lead": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "paras": [
+        "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-19。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+      }
+    },
+    {
+      "id": "auto-18892e40b4",
+      "date": "2026-12-19",
+      "tag": "专才与安全",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "lead": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "paras": [
+        "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-19。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+      }
+    },
+    {
+      "id": "auto-03004a8b3b",
+      "date": "2026-12-19",
+      "tag": "前沿观察",
+      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+      "lead": "从预测结构到设计功能，生命科学迎来关键跃迁",
+      "paras": [
+        "从预测结构到设计功能，生命科学迎来关键跃迁",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-19。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/517993.html"
+      }
+    },
+    {
       "id": "auto-6970dc72ae",
       "date": "2026-12-18",
       "tag": "专才与安全",
@@ -696,69 +759,6 @@
       "source": {
         "label": "MIT Technology Review",
         "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
-      }
-    },
-    {
-      "id": "auto-bd6b35933a",
-      "date": "2026-12-16",
-      "tag": "专才与安全",
-      "title": "Making data security an advantage in the AI era",
-      "lead": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand thei…",
-      "paras": [
-        "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
-      }
-    },
-    {
-      "id": "auto-9a55741495",
-      "date": "2026-12-16",
-      "tag": "专才与安全",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "lead": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers t…",
-      "paras": [
-        "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
-      }
-    },
-    {
-      "id": "auto-f83f682e2a",
-      "date": "2026-12-16",
-      "tag": "词元工厂",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "lead": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "paras": [
-        "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
       }
     }
   ]
