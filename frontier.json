@@ -6,6 +6,132 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-cccb4ee28b",
+      "date": "2026-12-20",
+      "tag": "词元工厂",
+      "title": "US Senate passes new chip export controls",
+      "lead": "The House could take up the bill on Monday.",
+      "paras": [
+        "The House could take up the bill on Monday.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-20。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+      }
+    },
+    {
+      "id": "auto-e34dbfac83",
+      "date": "2026-12-20",
+      "tag": "专才与安全",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "lead": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "paras": [
+        "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-20。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+      }
+    },
+    {
+      "id": "auto-7b654328a5",
+      "date": "2026-12-20",
+      "tag": "前沿观察",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "lead": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "paras": [
+        "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-20。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+      }
+    },
+    {
+      "id": "auto-801eb8f90b",
+      "date": "2026-12-20",
+      "tag": "前沿观察",
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "lead": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+      "paras": [
+        "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-20。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/518024.html"
+      }
+    },
+    {
+      "id": "auto-7cc556d137",
+      "date": "2026-12-20",
+      "tag": "智能体",
+      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+      "lead": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+      "paras": [
+        "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-20。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/518022.html"
+      }
+    },
+    {
+      "id": "auto-1cb335950f",
+      "date": "2026-12-20",
+      "tag": "具身与机器人",
+      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "lead": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+      "paras": [
+        "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-20。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
+      "attach": [
+        "w15d3",
+        "w15d5",
+        "w21d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/518015.html"
+      }
+    },
+    {
       "id": "auto-6f6076fcce",
       "date": "2026-12-19",
       "tag": "前沿观察",
@@ -633,132 +759,6 @@
       "source": {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
-      }
-    },
-    {
-      "id": "auto-15ead812a7",
-      "date": "2026-12-17",
-      "tag": "智能体",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "lead": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "paras": [
-        "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
-      }
-    },
-    {
-      "id": "auto-26d02030c2",
-      "date": "2026-12-17",
-      "tag": "专才与安全",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "lead": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the compani…",
-      "paras": [
-        "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-      }
-    },
-    {
-      "id": "auto-1547af384b",
-      "date": "2026-12-16",
-      "tag": "前沿观察",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "lead": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "paras": [
-        "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-      }
-    },
-    {
-      "id": "auto-25ccf4e9a9",
-      "date": "2026-12-16",
-      "tag": "专才与安全",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "lead": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "paras": [
-        "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
-      }
-    },
-    {
-      "id": "auto-61bbd28db5",
-      "date": "2026-12-16",
-      "tag": "前沿观察",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "lead": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding f…",
-      "paras": [
-        "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
-      }
-    },
-    {
-      "id": "auto-f2f2653696",
-      "date": "2026-12-16",
-      "tag": "产业落地",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "lead": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT…",
-      "paras": [
-        "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-16。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
-      "attach": [
-        "w21d1",
-        "w23d1",
-        "w19d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
       }
     }
   ]
