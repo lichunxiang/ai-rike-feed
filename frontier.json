@@ -1,10 +1,52 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-7092403e42",
+      "date": "2026-12-21",
+      "tag": "前沿观察",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "lead": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "paras": [
+        "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-21。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+      }
+    },
+    {
+      "id": "auto-6cd979dda2",
+      "date": "2026-12-20",
+      "tag": "前沿观察",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "lead": "\"If it replaces human creativity, then there's a problem.\"",
+      "paras": [
+        "\"If it replaces human creativity, then there's a problem.\"",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-20。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+      }
+    },
     {
       "id": "auto-cccb4ee28b",
       "date": "2026-12-20",
@@ -717,48 +759,6 @@
       "source": {
         "label": "arXiv cs.AI",
         "url": "https://arxiv.org/abs/2612.25160"
-      }
-    },
-    {
-      "id": "auto-8f6dbb2d09",
-      "date": "2026-12-17",
-      "tag": "具身与机器人",
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "lead": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream e…",
-      "paras": [
-        "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining. Across three downstream student-facing tasks, knowledge tracing, answer scoring and student simulation, math ability generally correlates with zero-shot performance but matters primarily when task data is scarce: lower math ability…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
-      "attach": [
-        "w15d3",
-        "w15d5",
-        "w21d1"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.25177"
-      }
-    },
-    {
-      "id": "auto-b4d3f51243",
-      "date": "2026-12-17",
-      "tag": "多模态",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "lead": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "paras": [
-        "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
-      "attach": [
-        "w15d3",
-        "w15d4",
-        "w15d5"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
       }
     }
   ]
