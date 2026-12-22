@@ -6,6 +6,195 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-0d16cffa92",
+      "date": "2026-12-22",
+      "tag": "智能体",
+      "title": "Bringing real-time security oversight to AI agents",
+      "lead": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "paras": [
+        "An early assessment of Google DeepMind’s built-in security oversight agent.",
+        "这条由 Google DeepMind 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      }
+    },
+    {
+      "id": "auto-c2b3316d1a",
+      "date": "2026-12-22",
+      "tag": "具身与机器人",
+      "title": "AI in science: 5 existential questions, answered",
+      "lead": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain l…",
+      "paras": [
+        "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
+      "attach": [
+        "w15d3",
+        "w15d5",
+        "w21d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+      }
+    },
+    {
+      "id": "auto-31aa890e48",
+      "date": "2026-12-22",
+      "tag": "智能体",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "lead": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "paras": [
+        "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+      }
+    },
+    {
+      "id": "auto-c67dba5f8b",
+      "date": "2026-12-22",
+      "tag": "前沿观察",
+      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "lead": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+      "paras": [
+        "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/518786.html"
+      }
+    },
+    {
+      "id": "auto-377a427219",
+      "date": "2026-12-22",
+      "tag": "前沿观察",
+      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+      "lead": "本来只是查个小漏洞，结果一路追到了1996年",
+      "paras": [
+        "本来只是查个小漏洞，结果一路追到了1996年",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/518752.html"
+      }
+    },
+    {
+      "id": "auto-ea25ddfcb2",
+      "date": "2026-12-22",
+      "tag": "前沿观察",
+      "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
+      "lead": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
+      "paras": [
+        "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/518701.html"
+      }
+    },
+    {
+      "id": "auto-9ed1e3c53b",
+      "date": "2026-12-22",
+      "tag": "前沿观察",
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "lead": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract…",
+      "paras": [
+        "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing power, it may nonetheless be insufficient or not cost-e…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.31364"
+      }
+    },
+    {
+      "id": "auto-4bc664d564",
+      "date": "2026-12-22",
+      "tag": "前沿观察",
+      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+      "lead": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to tur…",
+      "paras": [
+        "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to integrate reports and determine what requires further assessment can become a bottleneck. We develop a Bayesian framework linking AI-assisted reports to the AC's downstream workload, defined as the minimum additional assessment cost required to estimate paper quality at a fixed reliability target. We establish a paradox: AI assistance can improve both individual report accuracy and the panel's aggre…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.31382"
+      }
+    },
+    {
+      "id": "auto-462608f4ca",
+      "date": "2026-12-22",
+      "tag": "智能体",
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "lead": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Pre…",
+      "paras": [
+        "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-world request distributions and diverse capability cove…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.31455"
+      }
+    },
+    {
       "id": "auto-ed4558c73c",
       "date": "2026-12-21",
       "tag": "前沿观察",
@@ -570,195 +759,6 @@
       "source": {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
-      }
-    },
-    {
-      "id": "auto-54598e7810",
-      "date": "2026-12-18",
-      "tag": "智能体",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "lead": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "paras": [
-        "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/human-oversight-of-ai-research"
-      }
-    },
-    {
-      "id": "auto-f8b78f9bdf",
-      "date": "2026-12-18",
-      "tag": "前沿观察",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "lead": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "paras": [
-        "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/how-we-built-intelligent-ui"
-      }
-    },
-    {
-      "id": "auto-bb0b7a9e33",
-      "date": "2026-12-18",
-      "tag": "多模态",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "lead": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "paras": [
-        "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
-      "attach": [
-        "w15d3",
-        "w15d4",
-        "w15d5"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2"
-      }
-    },
-    {
-      "id": "auto-00ea9596e5",
-      "date": "2026-12-18",
-      "tag": "专才与安全",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "lead": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly power…",
-      "paras": [
-        "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
-      }
-    },
-    {
-      "id": "auto-b60fbb7312",
-      "date": "2026-12-18",
-      "tag": "多模态",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "lead": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "paras": [
-        "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
-      "attach": [
-        "w15d3",
-        "w15d4",
-        "w15d5"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-      }
-    },
-    {
-      "id": "auto-33101aef1c",
-      "date": "2026-12-18",
-      "tag": "前沿观察",
-      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
-      "lead": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
-      "paras": [
-        "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/517984.html"
-      }
-    },
-    {
-      "id": "auto-b2ad8ba98b",
-      "date": "2026-12-18",
-      "tag": "评测",
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "lead": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requ…",
-      "paras": [
-        "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate whether probability-anchored, context-sensitive adjudication improves precision after duplicate screening and assess its effects on recall. Methods: vigiTwin uses structured report data, contextual database frequencies and optional large language model extraction of demographic and source-context information. Subsequent classification is deterministic, assessing first non-indepen…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
-      "attach": [
-        "w16d1",
-        "w16d5",
-        "w19d4"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.27260"
-      }
-    },
-    {
-      "id": "auto-09623a5a13",
-      "date": "2026-12-18",
-      "tag": "评测",
-      "title": "Reliable Activation Steering under Sampling",
-      "lead": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabili…",
-      "paras": [
-        "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such evaluations can conceal tail risks, as even rare failures can affect many users at deployment scale. In this work, we evaluate six steering methods and find that they are unreliable under repeated sampling, and that increasing steering strength degrades free-form answer quality without eliminating these failures. To address this, we use reinforcement…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
-      "attach": [
-        "w16d1",
-        "w16d5",
-        "w19d4"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.27282"
-      }
-    },
-    {
-      "id": "auto-e9e15dbeb7",
-      "date": "2026-12-18",
-      "tag": "智能体",
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "lead": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deploym…",
-      "paras": [
-        "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organization to (authority), and how much work is assigned to it (delegation). Enterprise readiness then de…",
-        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "arXiv cs.AI",
-        "url": "https://arxiv.org/abs/2612.27320"
       }
     }
   ]
