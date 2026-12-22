@@ -1,10 +1,136 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-ed4558c73c",
+      "date": "2026-12-21",
+      "tag": "前沿观察",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "lead": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 sci…",
+      "paras": [
+        "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-21。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+      }
+    },
+    {
+      "id": "auto-f2f753e0f0",
+      "date": "2026-12-21",
+      "tag": "专才与安全",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "lead": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "paras": [
+        "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-21。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      }
+    },
+    {
+      "id": "auto-da164493e5",
+      "date": "2026-12-21",
+      "tag": "专才与安全",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "lead": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "paras": [
+        "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-21。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+      }
+    },
+    {
+      "id": "auto-f8fc7b2561",
+      "date": "2026-12-21",
+      "tag": "产品与组织",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "lead": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "paras": [
+        "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-21。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
+      "attach": [
+        "w19d5",
+        "w22d3",
+        "w23d3"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      }
+    },
+    {
+      "id": "auto-409978d79b",
+      "date": "2026-12-21",
+      "tag": "多模态",
+      "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+      "lead": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+      "paras": [
+        "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-21。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
+      "attach": [
+        "w15d3",
+        "w15d4",
+        "w15d5"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/518369.html"
+      }
+    },
+    {
+      "id": "auto-f5038702f9",
+      "date": "2026-12-21",
+      "tag": "词元工厂",
+      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+      "lead": "一场实操、六场分享，全景透视大模型高性能推理",
+      "paras": [
+        "一场实操、六场分享，全景透视大模型高性能推理",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-21。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/518337.html"
+      }
+    },
     {
       "id": "auto-addc6027e1",
       "date": "2026-12-21",
@@ -633,132 +759,6 @@
       "source": {
         "label": "arXiv cs.AI",
         "url": "https://arxiv.org/abs/2612.27320"
-      }
-    },
-    {
-      "id": "auto-4d1624a541",
-      "date": "2026-12-18",
-      "tag": "前沿观察",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "lead": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-      "paras": [
-        "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
-      }
-    },
-    {
-      "id": "auto-c70ef96f42",
-      "date": "2026-12-18",
-      "tag": "专才与安全",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "lead": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "paras": [
-        "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
-      }
-    },
-    {
-      "id": "auto-c163c4a461",
-      "date": "2026-12-17",
-      "tag": "专才与安全",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "lead": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "paras": [
-        "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
-      }
-    },
-    {
-      "id": "auto-c1580fd0a9",
-      "date": "2026-12-17",
-      "tag": "前沿观察",
-      "title": "Global post-election report",
-      "lead": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "paras": [
-        "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/global-post-election-report"
-      }
-    },
-    {
-      "id": "auto-ff1842143a",
-      "date": "2026-12-17",
-      "tag": "专才与安全",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "lead": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "paras": [
-        "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
-      }
-    },
-    {
-      "id": "auto-5fc6ff3a40",
-      "date": "2026-12-17",
-      "tag": "词元工厂",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "lead": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "paras": [
-        "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-17。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
       }
     }
   ]
