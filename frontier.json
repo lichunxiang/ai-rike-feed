@@ -6,6 +6,132 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-74a4074845",
+      "date": "2026-12-22",
+      "tag": "前沿观察",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "lead": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "paras": [
+        "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates"
+      }
+    },
+    {
+      "id": "auto-542ff4acf7",
+      "date": "2026-12-22",
+      "tag": "专才与安全",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "lead": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "paras": [
+        "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/openai-safety-cases-update"
+      }
+    },
+    {
+      "id": "auto-d06eb705da",
+      "date": "2026-12-22",
+      "tag": "产品与组织",
+      "title": "Opening an OpenAI Office in Canada",
+      "lead": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "paras": [
+        "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
+      "attach": [
+        "w19d5",
+        "w22d3",
+        "w23d3"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+      }
+    },
+    {
+      "id": "auto-75b516d684",
+      "date": "2026-12-22",
+      "tag": "产品与组织",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "lead": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "paras": [
+        "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
+      "attach": [
+        "w19d5",
+        "w22d3",
+        "w23d3"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      }
+    },
+    {
+      "id": "auto-e45d232e2a",
+      "date": "2026-12-22",
+      "tag": "智能体",
+      "title": "AI agents are asking questions about their consciousness",
+      "lead": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "paras": [
+        "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+      }
+    },
+    {
+      "id": "auto-9f23e1311b",
+      "date": "2026-12-22",
+      "tag": "智能体",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "lead": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "paras": [
+        "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+      }
+    },
+    {
       "id": "auto-0d16cffa92",
       "date": "2026-12-22",
       "tag": "智能体",
@@ -633,132 +759,6 @@
       "source": {
         "label": "量子位",
         "url": "https://www.qbitai.com/2026/12/518022.html"
-      }
-    },
-    {
-      "id": "auto-1cb335950f",
-      "date": "2026-12-20",
-      "tag": "具身与机器人",
-      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
-      "lead": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
-      "paras": [
-        "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-20。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
-      "attach": [
-        "w15d3",
-        "w15d5",
-        "w21d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/518015.html"
-      }
-    },
-    {
-      "id": "auto-6f6076fcce",
-      "date": "2026-12-19",
-      "tag": "前沿观察",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "lead": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "paras": [
-        "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-19。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
-      }
-    },
-    {
-      "id": "auto-18892e40b4",
-      "date": "2026-12-19",
-      "tag": "专才与安全",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "lead": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "paras": [
-        "Anthropic said, \"We expect this approach to be unpopular.\"",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-19。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
-      }
-    },
-    {
-      "id": "auto-03004a8b3b",
-      "date": "2026-12-19",
-      "tag": "前沿观察",
-      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-      "lead": "从预测结构到设计功能，生命科学迎来关键跃迁",
-      "paras": [
-        "从预测结构到设计功能，生命科学迎来关键跃迁",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-19。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/517993.html"
-      }
-    },
-    {
-      "id": "auto-6970dc72ae",
-      "date": "2026-12-18",
-      "tag": "专才与安全",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "lead": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "paras": [
-        "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-      }
-    },
-    {
-      "id": "auto-b0a6995811",
-      "date": "2026-12-18",
-      "tag": "前沿观察",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "lead": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "paras": [
-        "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-18。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
       }
     }
   ]
