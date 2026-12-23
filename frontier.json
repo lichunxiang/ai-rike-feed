@@ -1,10 +1,73 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-b22a476904",
+      "date": "2026-12-23",
+      "tag": "评测",
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "lead": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "paras": [
+        "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-23。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
+      "attach": [
+        "w16d1",
+        "w16d5",
+        "w19d4"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/518952.html"
+      }
+    },
+    {
+      "id": "auto-1772620057",
+      "date": "2026-12-23",
+      "tag": "前沿观察",
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "lead": "虚拟细胞研发的新药正式进入人体试验阶段。",
+      "paras": [
+        "虚拟细胞研发的新药正式进入人体试验阶段。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-23。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/518946.html"
+      }
+    },
+    {
+      "id": "auto-66fa56ba75",
+      "date": "2026-12-23",
+      "tag": "前沿观察",
+      "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+      "lead": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+      "paras": [
+        "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-23。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/518942.html"
+      }
+    },
     {
       "id": "auto-74a4074845",
       "date": "2026-12-22",
@@ -696,69 +759,6 @@
       "source": {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
-      }
-    },
-    {
-      "id": "auto-7b654328a5",
-      "date": "2026-12-20",
-      "tag": "前沿观察",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "lead": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "paras": [
-        "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-20。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
-      }
-    },
-    {
-      "id": "auto-801eb8f90b",
-      "date": "2026-12-20",
-      "tag": "前沿观察",
-      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-      "lead": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
-      "paras": [
-        "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-20。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/518024.html"
-      }
-    },
-    {
-      "id": "auto-7cc556d137",
-      "date": "2026-12-20",
-      "tag": "智能体",
-      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
-      "lead": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
-      "paras": [
-        "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-20。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/518022.html"
       }
     }
   ]
