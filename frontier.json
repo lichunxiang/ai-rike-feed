@@ -1,10 +1,52 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-1a4dce0174",
+      "date": "2026-12-23",
+      "tag": "智能体",
+      "title": "A Sonnet for Another Machine",
+      "lead": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "paras": [
+        "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-23。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      }
+    },
+    {
+      "id": "auto-8a68b83bb3",
+      "date": "2026-12-23",
+      "tag": "专才与安全",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "lead": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "paras": [
+        "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-23。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      }
+    },
     {
       "id": "auto-84d5c7fa27",
       "date": "2026-12-23",
@@ -717,48 +759,6 @@
       "source": {
         "label": "OpenAI",
         "url": "https://openai.com/index/voyager"
-      }
-    },
-    {
-      "id": "auto-828f66bf60",
-      "date": "2026-12-21",
-      "tag": "前沿观察",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "lead": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "paras": [
-        "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-21。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/gpt-ada-physics"
-      }
-    },
-    {
-      "id": "auto-81803842c0",
-      "date": "2026-12-21",
-      "tag": "前沿观察",
-      "title": "The next generation of game development",
-      "lead": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "paras": [
-        "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-21。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/next-generation-game-development"
       }
     }
   ]
