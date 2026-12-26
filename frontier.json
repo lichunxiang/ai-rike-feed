@@ -6,6 +6,27 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-dc40c66394",
+      "date": "2026-12-26",
+      "tag": "前沿观察",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "lead": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "paras": [
+        "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-26。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/519644.html"
+      }
+    },
+    {
       "id": "auto-65c4fa6869",
       "date": "2026-12-26",
       "tag": "前沿观察",
@@ -738,27 +759,6 @@
       "source": {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
-      }
-    },
-    {
-      "id": "auto-0d16cffa92",
-      "date": "2026-12-22",
-      "tag": "智能体",
-      "title": "Bringing real-time security oversight to AI agents",
-      "lead": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "paras": [
-        "An early assessment of Google DeepMind’s built-in security oversight agent.",
-        "这条由 Google DeepMind 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
       }
     }
   ]
