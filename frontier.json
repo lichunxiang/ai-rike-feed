@@ -1,10 +1,115 @@
 {
   "edition": "2026.12",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "headline": "自动抓取：过去几天的 AI 变化",
   "intro": "这一版由 GitHub Actions 从公开 RSS/Atom 源自动抓取，每 6 小时检查一次。只保留标题、摘要、来源和挂回课程；数字与结论以原文为准。",
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
+    {
+      "id": "auto-65c4fa6869",
+      "date": "2026-12-26",
+      "tag": "前沿观察",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "lead": "Claude此前就被质疑故意搞砸AI研究",
+      "paras": [
+        "Claude此前就被质疑故意搞砸AI研究",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-26。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/519593.html"
+      }
+    },
+    {
+      "id": "auto-4c91277ad6",
+      "date": "2026-12-26",
+      "tag": "智能体",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "lead": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence m…",
+      "paras": [
+        "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied the information available to the agent. From weights alone, Opus 5.5 correctly ordered checkpoints…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-26。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.39780"
+      }
+    },
+    {
+      "id": "auto-b5fe010b2b",
+      "date": "2026-12-26",
+      "tag": "智能体",
+      "title": "Safe Automated Research",
+      "lead": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of ali…",
+      "paras": [
+        "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-26。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.39815"
+      }
+    },
+    {
+      "id": "auto-c5cb4f8650",
+      "date": "2026-12-26",
+      "tag": "评测",
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "lead": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scr…",
+      "paras": [
+        "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to the selection of a 51.5-million-parameter architecture. Evaluated on a gold-standard dataset using Ch…",
+        "这条由 arXiv cs.AI 的公开 RSS 自动抓取，日期为 2026-12-26。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
+      "attach": [
+        "w16d1",
+        "w16d5",
+        "w19d4"
+      ],
+      "source": {
+        "label": "arXiv cs.AI",
+        "url": "https://arxiv.org/abs/2612.39824"
+      }
+    },
+    {
+      "id": "auto-62443ddfcb",
+      "date": "2026-12-25",
+      "tag": "专才与安全",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "lead": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superint…",
+      "paras": [
+        "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-25。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+      }
+    },
     {
       "id": "auto-7d0679d253",
       "date": "2026-12-25",
@@ -654,111 +759,6 @@
       "source": {
         "label": "Google DeepMind",
         "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-      }
-    },
-    {
-      "id": "auto-c2b3316d1a",
-      "date": "2026-12-22",
-      "tag": "具身与机器人",
-      "title": "AI in science: 5 existential questions, answered",
-      "lead": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain l…",
-      "paras": [
-        "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
-        "这条由 MIT Technology Review 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
-      "attach": [
-        "w15d3",
-        "w15d5",
-        "w21d1"
-      ],
-      "source": {
-        "label": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
-      }
-    },
-    {
-      "id": "auto-31aa890e48",
-      "date": "2026-12-22",
-      "tag": "智能体",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "lead": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "paras": [
-        "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
-      }
-    },
-    {
-      "id": "auto-c67dba5f8b",
-      "date": "2026-12-22",
-      "tag": "前沿观察",
-      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
-      "lead": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
-      "paras": [
-        "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/518786.html"
-      }
-    },
-    {
-      "id": "auto-377a427219",
-      "date": "2026-12-22",
-      "tag": "前沿观察",
-      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-      "lead": "本来只是查个小漏洞，结果一路追到了1996年",
-      "paras": [
-        "本来只是查个小漏洞，结果一路追到了1996年",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/518752.html"
-      }
-    },
-    {
-      "id": "auto-ea25ddfcb2",
-      "date": "2026-12-22",
-      "tag": "前沿观察",
-      "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
-      "lead": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
-      "paras": [
-        "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/518701.html"
       }
     }
   ]
