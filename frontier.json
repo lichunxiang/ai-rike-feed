@@ -6,6 +6,69 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-54d71e007d",
+      "date": "2026-12-27",
+      "tag": "词元工厂",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "lead": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "paras": [
+        "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-27。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      }
+    },
+    {
+      "id": "auto-c8bfdc736a",
+      "date": "2026-12-27",
+      "tag": "专才与安全",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "lead": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "paras": [
+        "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-27。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      }
+    },
+    {
+      "id": "auto-77d0b6b8f4",
+      "date": "2026-12-27",
+      "tag": "专才与安全",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "lead": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across…",
+      "paras": [
+        "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-27。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      }
+    },
+    {
       "id": "auto-ddb2b46e82",
       "date": "2026-12-27",
       "tag": "智能体",
@@ -696,69 +759,6 @@
       "source": {
         "label": "量子位",
         "url": "https://www.qbitai.com/2026/12/518946.html"
-      }
-    },
-    {
-      "id": "auto-66fa56ba75",
-      "date": "2026-12-23",
-      "tag": "前沿观察",
-      "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
-      "lead": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
-      "paras": [
-        "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-23。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/518942.html"
-      }
-    },
-    {
-      "id": "auto-0d16cffa92",
-      "date": "2026-12-22",
-      "tag": "智能体",
-      "title": "Bringing real-time security oversight to AI agents",
-      "lead": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "paras": [
-        "An early assessment of Google DeepMind’s built-in security oversight agent.",
-        "这条由 Google DeepMind 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-      }
-    },
-    {
-      "id": "auto-74a4074845",
-      "date": "2026-12-22",
-      "tag": "前沿观察",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "lead": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "paras": [
-        "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/chatgpt-financial-services-updates"
       }
     }
   ]
