@@ -6,6 +6,48 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-ddb2b46e82",
+      "date": "2026-12-27",
+      "tag": "智能体",
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "lead": "终极目标是亲手下架Claude Code",
+      "paras": [
+        "终极目标是亲手下架Claude Code",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-27。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w18d1",
+        "w19d3",
+        "w01d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/519770.html"
+      }
+    },
+    {
+      "id": "auto-a200bef40a",
+      "date": "2026-12-26",
+      "tag": "开放权重",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "lead": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+      "paras": [
+        "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-26。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "开放权重不等于随便用；许可、激活参数、显存和吞吐，决定它是不是真的「用得起」。",
+      "attach": [
+        "w16d1",
+        "w13d5",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/519715.html"
+      }
+    },
+    {
       "id": "auto-752972fba2",
       "date": "2026-12-26",
       "tag": "前沿观察",
@@ -717,48 +759,6 @@
       "source": {
         "label": "OpenAI",
         "url": "https://openai.com/index/chatgpt-financial-services-updates"
-      }
-    },
-    {
-      "id": "auto-542ff4acf7",
-      "date": "2026-12-22",
-      "tag": "专才与安全",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "lead": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "paras": [
-        "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/openai-safety-cases-update"
-      }
-    },
-    {
-      "id": "auto-d06eb705da",
-      "date": "2026-12-22",
-      "tag": "产品与组织",
-      "title": "Opening an OpenAI Office in Canada",
-      "lead": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "paras": [
-        "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-        "这条由 OpenAI 的公开 RSS 自动抓取，日期为 2026-12-22。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
-      "attach": [
-        "w19d5",
-        "w22d3",
-        "w23d3"
-      ],
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/opening-an-openai-office-in-canada"
       }
     }
   ]
