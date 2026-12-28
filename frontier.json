@@ -6,6 +6,132 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-fb1026753a",
+      "date": "2026-12-28",
+      "tag": "专才与安全",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "lead": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "paras": [
+        "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-28。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      }
+    },
+    {
+      "id": "auto-427375e774",
+      "date": "2026-12-28",
+      "tag": "前沿观察",
+      "title": "Can a word-guessing game keep AI under control?",
+      "lead": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "paras": [
+        "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-28。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      }
+    },
+    {
+      "id": "auto-fad98e4e63",
+      "date": "2026-12-28",
+      "tag": "产品与组织",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "lead": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "paras": [
+        "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-28。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
+      "attach": [
+        "w19d5",
+        "w22d3",
+        "w23d3"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+      }
+    },
+    {
+      "id": "auto-499cb666f6",
+      "date": "2026-12-28",
+      "tag": "前沿观察",
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "lead": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+      "paras": [
+        "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-28。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/519897.html"
+      }
+    },
+    {
+      "id": "auto-25752b0b30",
+      "date": "2026-12-28",
+      "tag": "专才与安全",
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "lead": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+      "paras": [
+        "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-28。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
+      "attach": [
+        "w16d3",
+        "w20d4",
+        "w23d4"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/519893.html"
+      }
+    },
+    {
+      "id": "auto-262889c106",
+      "date": "2026-12-28",
+      "tag": "词元工厂",
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "lead": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+      "paras": [
+        "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-28。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
+      "attach": [
+        "w12d4",
+        "w20d3",
+        "w22d2"
+      ],
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/519889.html"
+      }
+    },
+    {
       "id": "auto-54d71e007d",
       "date": "2026-12-27",
       "tag": "词元工厂",
@@ -633,132 +759,6 @@
       "source": {
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-      }
-    },
-    {
-      "id": "auto-0a20665ede",
-      "date": "2026-12-23",
-      "tag": "专才与安全",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "lead": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "paras": [
-        "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-23。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-      }
-    },
-    {
-      "id": "auto-f49c5e712b",
-      "date": "2026-12-23",
-      "tag": "具身与机器人",
-      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-      "lead": "从数据基座到统一训练，让具身模型更快跑起来",
-      "paras": [
-        "从数据基座到统一训练，让具身模型更快跑起来",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-23。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
-      "attach": [
-        "w15d3",
-        "w15d5",
-        "w21d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/519073.html"
-      }
-    },
-    {
-      "id": "auto-2a30ce86fb",
-      "date": "2026-12-23",
-      "tag": "多模态",
-      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-      "lead": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
-      "paras": [
-        "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-23。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看输入输出是否真的多模态，还是只加了一个接口；生成质量、延迟和版权，是三件事。",
-      "attach": [
-        "w15d3",
-        "w15d4",
-        "w15d5"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/519067.html"
-      }
-    },
-    {
-      "id": "auto-d89c1c4251",
-      "date": "2026-12-23",
-      "tag": "词元工厂",
-      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-      "lead": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-      "paras": [
-        "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-23。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "别只看模型分数，问清 token 成本曲线：吞吐、缓存命中、延迟和利用率，最后都会写进价格。",
-      "attach": [
-        "w12d4",
-        "w20d3",
-        "w22d2"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/519046.html"
-      }
-    },
-    {
-      "id": "auto-b22a476904",
-      "date": "2026-12-23",
-      "tag": "评测",
-      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
-      "lead": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-      "paras": [
-        "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-23。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "先问测的是什么、怎么测、和谁比；同一个模型在不同榜单上领先或落后，往往不是矛盾。",
-      "attach": [
-        "w16d1",
-        "w16d5",
-        "w19d4"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/518952.html"
-      }
-    },
-    {
-      "id": "auto-1772620057",
-      "date": "2026-12-23",
-      "tag": "前沿观察",
-      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
-      "lead": "虚拟细胞研发的新药正式进入人体试验阶段。",
-      "paras": [
-        "虚拟细胞研发的新药正式进入人体试验阶段。",
-        "这条由 量子位 的公开 RSS 自动抓取，日期为 2026-12-23。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w01d1",
-        "w16d1",
-        "w22d1"
-      ],
-      "source": {
-        "label": "量子位",
-        "url": "https://www.qbitai.com/2026/12/518946.html"
       }
     }
   ]
