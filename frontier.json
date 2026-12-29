@@ -6,6 +6,48 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-6722904425",
+      "date": "2026-12-29",
+      "tag": "具身与机器人",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "lead": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "paras": [
+        "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-29。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它在真实环境里能连续完成多少步、失败后怎么恢复；演示视频和可重复运行，是两件事。",
+      "attach": [
+        "w15d3",
+        "w15d5",
+        "w21d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+      }
+    },
+    {
+      "id": "auto-5058589de9",
+      "date": "2026-12-29",
+      "tag": "前沿观察",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "lead": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where inve…",
+      "paras": [
+        "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-29。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+      }
+    },
+    {
       "id": "auto-fb1026753a",
       "date": "2026-12-28",
       "tag": "专才与安全",
@@ -717,48 +759,6 @@
       "source": {
         "label": "MIT Technology Review",
         "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
-      }
-    },
-    {
-      "id": "auto-f1007becec",
-      "date": "2026-12-23",
-      "tag": "专才与安全",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "lead": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "paras": [
-        "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-23。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "能力越强，准入越窄；看它要求什么身份、审批和审计，再判断能不能用在真实业务里。",
-      "attach": [
-        "w16d3",
-        "w20d4",
-        "w23d4"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-      }
-    },
-    {
-      "id": "auto-8ad5fed32f",
-      "date": "2026-12-23",
-      "tag": "智能体",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "lead": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent re…",
-      "paras": [
-        "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-23。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
       }
     }
   ]
