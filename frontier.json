@@ -6,6 +6,48 @@
   "note": "自动抓取，未经人工审核。每条都标了来源，重要判断请点开原文核对。",
   "signals": [
     {
+      "id": "auto-c48b9bc3f1",
+      "date": "2026-12-31",
+      "tag": "前沿观察",
+      "title": "AI is coming up with math that even experts find strange",
+      "lead": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "paras": [
+        "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-31。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
+      "attach": [
+        "w01d1",
+        "w16d1",
+        "w22d1"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+      }
+    },
+    {
+      "id": "auto-139d29b568",
+      "date": "2026-12-31",
+      "tag": "产品与组织",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "lead": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "paras": [
+        "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-31。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
+      ],
+      "soWhat": "看它改变的是哪一段工作流、谁的工作被重新分配；只增加一个聊天框，通常不算产品变化。",
+      "attach": [
+        "w19d5",
+        "w22d3",
+        "w23d3"
+      ],
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+      }
+    },
+    {
       "id": "auto-d63787d201",
       "date": "2026-12-30",
       "tag": "前沿观察",
@@ -717,48 +759,6 @@
       "source": {
         "label": "MIT Technology Review",
         "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
-      }
-    },
-    {
-      "id": "auto-ce5ce050f4",
-      "date": "2026-12-24",
-      "tag": "产业落地",
-      "title": "Why tech made us feel insane this year",
-      "lead": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "paras": [
-        "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-24。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它替掉了哪一步动作、出错时谁兜底；行业里真正的差别通常在数据和流程，不在模型名字。",
-      "attach": [
-        "w21d1",
-        "w23d1",
-        "w19d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
-      }
-    },
-    {
-      "id": "auto-1d036cc678",
-      "date": "2026-12-24",
-      "tag": "智能体",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "lead": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "paras": [
-        "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-        "这条由 TechCrunch 的公开 RSS 自动抓取，日期为 2026-12-24。只保留标题和摘要层的信息，细节与数字请点开原文核对。"
-      ],
-      "soWhat": "看它把哪些动作交给模型、哪些仍由人批准；权限、回滚和失败后的责任，比演示更重要。",
-      "attach": [
-        "w18d1",
-        "w19d3",
-        "w01d1"
-      ],
-      "source": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
       }
     }
   ]
